@@ -1,9 +1,108 @@
 {
   "topic": "ai",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "version": 1,
   "window_days": 7,
   "themes": {
+    "microsoft-mai-cyber-flash": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "Microsoft, 보안 특화 AI 'MAI Cyber 2 Flash' 출시 — 100만 토큰 컨텍스트"
+      ]
+    },
+    "deepseek-math-imo-opensource": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "DeepSeek, IMO 2025 금메달 수준 오픈소스 수학 AI 모델 공개"
+      ]
+    },
+    "deepmind-alphagenome-research-api": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "Google DeepMind, DNA 해독 AI 'AlphaGenome 2' 비상업 연구 API 공개"
+      ]
+    },
+    "foxbrain-v2-honhai-llm": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "훙하이(폭스콘) 연구소, 310억 파라미터 LLM 'FoxBrain v2.1' 공개"
+      ]
+    },
+    "meta-muse-uk-banks-block": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "Meta 'Muse' AI 에이전트, 영국 출시 임박 — 주요 은행 5곳 차단 선언"
+      ]
+    },
+    "openai-chatgpt-brand-ad-agents": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI, ChatGPT에서 광고 클릭형 브랜드 AI 에이전트 테스트 중"
+      ]
+    },
+    "tencent-deepseek-speculative-decoder": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "텐센트, DeepSeek 추론 가속 오픈소스 'Speculative Decoder' 공개"
+      ]
+    },
+    "google-cogentic-math-proof": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "Google, 멀티에이전트 수학 증명 시스템 'Cogentic'으로 미해결 문제 5건 해결"
+      ]
+    },
+    "bain-capital-ventures-ai-fund": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "베인캐피탈 벤처스, AI 스타트업 집중 투자 11호 펀드 16억 달러 결성"
+      ]
+    },
+    "openai-synopsys-chip-design-ai": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI-Synopsys, 반도체 설계 자동화 AI 모델 연말 정식 출시 예정"
+      ]
+    },
+    "ny-ai-chatbot-child-protection": {
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "normal",
+      "example_titles": [
+        "뉴욕주, AI 챗봇 아동 보호법 서명 — 미성년자 대상 조작적 설계 금지"
+      ]
+    },
     "nvidia-megaspeed-china-smuggle": {
       "count": 1,
       "first_seen": "2026-11-28",
@@ -59,12 +158,13 @@
       ]
     },
     "congress-ai-regulation-stall": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "normal",
       "example_titles": [
-        "미 의회 AI 규제법 연내 처리 사실상 불발 — 주(州) 권한 갈등이 발목"
+        "미 의회 AI 규제법 연내 처리 사실상 불발 — 주(州) 권한 갈등이 발목",
+        "미 의회, AI 규제법 연내 처리 사실상 불발 — 주·연방 관할권 갈등 고착"
       ]
     },
     "tencent-hy4-flash-opensourced": {
@@ -658,13 +758,14 @@
       ]
     },
     "trump-xi-ai-summit-talks": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "normal",
       "example_titles": [
         "트럼프 행정부, 시진핑 방미 계기로 중국과 AI 위험 대화 추진 검토",
-        "트럼프 행정부, 시진핑 방미 계기로 미·중 AI 위험 대화 추진"
+        "트럼프 행정부, 시진핑 방미 계기로 미·중 AI 위험 대화 추진",
+        "트럼프 행정부, 시진핑 방미 계기 미·중 AI 위험 감소 대화 추진"
       ]
     },
     "benioff-ai-safety-accountability": {
