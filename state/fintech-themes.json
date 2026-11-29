@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "window_days": 7,
   "themes": [
     {
@@ -31,9 +31,9 @@
     },
     {
       "keyword": "tosspayments-viva-merger",
-      "count": 10,
+      "count": 11,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
         "investment-tosspayments",
         "investment-tosspayments-1110",
@@ -44,7 +44,8 @@
         "investment-tosspayments-merger",
         "digital-banking-tosspayments-viva-merger",
         "digital-banking-tosspayments-viva",
-        "digital-banking-tosspayments-viva-delay-1128"
+        "digital-banking-tosspayments-viva-delay-1128",
+        "digital-banking-tosspayments-viva-delay-1129"
       ]
     },
     {
@@ -367,14 +368,15 @@
     },
     {
       "keyword": "payhawk-series-c-goldman",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
         "investment-payhawk-series-c",
         "investment-payhawk-series-c",
         "investment-payhawk-series-c-goldman",
-        "investment-payhawk-series-c-1128"
+        "investment-payhawk-series-c-1128",
+        "investment-payhawk-series-c-1129"
       ]
     },
     {
@@ -441,13 +443,14 @@
     },
     {
       "keyword": "bill-tpg-takeprivate",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
         "investment-bill-tpg-6b-takeprivate",
         "investment-bill-tpg-6b-takeprivate",
-        "investment-bill-tpg-1128"
+        "investment-bill-tpg-1128",
+        "investment-bill-tpg-1129"
       ]
     },
     {
@@ -528,13 +531,14 @@
     },
     {
       "keyword": "payoneer-payo-occ-bank",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
         "regulation-payoneer-occ",
         "regulation-payoneer-occ",
-        "regulation-payoneer-occ-conditional-1128"
+        "regulation-payoneer-occ-conditional-1128",
+        "regulation-payoneer-occ-charter-1129"
       ]
     },
     {
@@ -644,38 +648,42 @@
     },
     {
       "keyword": "brazil-b3-brl-stablecoin",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "payments-brazil-b3-brl-stablecoin-1128"
+        "payments-brazil-b3-brl-stablecoin-1128",
+        "payments-brazil-b3-brl-stablecoin-1129"
       ]
     },
     {
       "keyword": "straitsx-ocbc-stablecoin-pilot",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "payments-straitsx-ocbc-stablecoin-1128"
+        "payments-straitsx-ocbc-stablecoin-1128",
+        "payments-straitsx-ocbc-stablecoin-1129"
       ]
     },
     {
       "keyword": "stablecoin-volume-2026",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "payments-stablecoin-482b-1128"
+        "payments-stablecoin-482b-1128",
+        "regulation-stablecoin-volume-q3-1129"
       ]
     },
     {
       "keyword": "stablecoin-walled-gardens",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "payments-stablecoin-walled-gardens-1128"
+        "payments-stablecoin-walled-gardens-1128",
+        "regulation-bcg-stablecoin-silos-1129"
       ]
     },
     {
@@ -689,11 +697,12 @@
     },
     {
       "keyword": "mtn-africa-bank-license",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "remittance-mtn-bank-license-1128"
+        "remittance-mtn-bank-license-1128",
+        "digital-banking-mtn-bank-license-1129"
       ]
     },
     {
@@ -707,11 +716,12 @@
     },
     {
       "keyword": "revolut-115b-valuation",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "digital-banking-revolut-115b-1128"
+        "digital-banking-revolut-115b-1128",
+        "digital-banking-revolut-115b-1129"
       ]
     },
     {
@@ -725,38 +735,78 @@
     },
     {
       "keyword": "eu-fida-open-finance-withdrawal",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "regulation-eu-fida-withdrawal-1128"
+        "regulation-eu-fida-withdrawal-1128",
+        "regulation-eu-fida-withdrawal-1129"
       ]
     },
     {
       "keyword": "esma-mica-stablecoin-deadline",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "regulation-esma-mica-deadline-1128"
+        "regulation-esma-mica-deadline-1128",
+        "regulation-esma-mica-deadline-1129"
       ]
     },
     {
       "keyword": "nuvei-payoneer-acquisition",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "investment-nuvei-payoneer-1128"
+        "investment-nuvei-payoneer-1128",
+        "investment-nuvei-payoneer-1129"
       ]
     },
     {
       "keyword": "imprint-cobranded-funding",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "articles": [
-        "investment-imprint-130m-1128"
+        "investment-imprint-130m-1128",
+        "investment-imprint-130m-1129"
+      ]
+    },
+    {
+      "keyword": "remitly-stablecoin-wallet",
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "articles": [
+        "payments-remitly-stablecoin-1129"
+      ]
+    },
+    {
+      "keyword": "asean-defa-crossborder",
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "articles": [
+        "remittance-asean-defa-1129"
+      ]
+    },
+    {
+      "keyword": "wise-gotyme-philippines",
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "articles": [
+        "remittance-wise-gotyme-1129"
+      ]
+    },
+    {
+      "keyword": "tamara-sandp-rating",
+      "count": 1,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "articles": [
+        "lending-tamara-sandp-1129"
       ]
     }
   ]
