@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "version": 1,
   "window_days": 7,
   "themes": {
@@ -13,17 +13,6 @@
         "Anthropic IPO 로드쇼 개시 — 주당 70~78달러·나스닥 'ANT'",
         "Anthropic, 나스닥 'ANT' 첫 거래 개시",
         "Anthropic 주가 $100 재돌파 — 나스닥 상장 후 첫 회복"
-      ]
-    },
-    "nvidia-ceo-spy-investigation": {
-      "count": 8,
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-24",
-      "status": "saturated",
-      "example_titles": [
-        "젠슨 황 CEO, 스파이 혐의 조사 압박에 엔비디아 사임",
-        "Jensen Huang, Nvidia CEO 즉각 사임 — 중국 정보기관 연계 의혹 확인",
-        "젠슨 황, Nvidia CEO 복귀 — 조사는 진행 중·증시 급반등"
       ]
     },
     "trump-xi-ai-summit-talks": {
@@ -45,126 +34,6 @@
         "한국 국가자격시험에서 AI 활용 부정행위 5건 적발·1건 무효 처리",
         "최교진 교육부 장관, 수능 AI 부정행위 대책 혼선 책임지고 사퇴",
         "AI 혼란이 정부에 던진 숙제 — 시험 부정행위·AI 안경 단속 미흡"
-      ]
-    },
-    "openai-pretraining-common-limits": {
-      "count": 2,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "OpenAI, 사전학습 퍼플렉서티 수치 최초 공개…업계 공동 한계선 제안",
-        "OpenAI 수석 과학자 Pachocki, 퍼플렉서티 기반 AI 개발 공동 한계선 제안"
-      ]
-    },
-    "amazon-decart-acquisition": {
-      "count": 2,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "아마존, AI 칩 최적화 스타트업 데카르트 75억달러에 인수 임박",
-        "아마존, AI 칩 최적화 스타트업 Decart 75억 달러에 인수 — Trainium 칩 판매 채비"
-      ]
-    },
-    "nasdaq-ai-tech-correction": {
-      "count": 2,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "나스닥 시총 일주일 새 5천조원 증발…'AI 투자 회의론' 확산",
-        "AI주 급락에 닷컴버블 경고 — 한국 수출·소비·세수까지 타격 우려"
-      ]
-    },
-    "claude-fable-benchlm-top": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "Claude Fable 5.2, BenchLM 종합 평가 1위 — Gemini 4 Neon·GPT-6.2 Astra 압도"
-      ]
-    },
-    "google-search-ai-drive-wallet": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "Google 검색 AI 모드, 구글 드라이브·Wallet 연동으로 개인화 답변 확대"
-      ]
-    },
-    "naver-kakao-agent-launch": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "네이버·카카오, AI 에이전트 12월 출시 — API·CUA 병행으로 안전성 강화"
-      ]
-    },
-    "deepmind-lean4-quantum": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "구글 DeepMind, Lean 4 양자 알고리즘 검증 프레임워크 오픈소스 공개"
-      ]
-    },
-    "sierra-series-f-funding": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "Sierra, 시리즈 F 17억 5천만 달러 조달 — 2026년 11월 AI 단일 최대 라운드"
-      ]
-    },
-    "kakao-legal-clearance-ai": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "카카오 창업자 김범수 무죄 → 사법리스크 해소, 연내 AI 서비스 출시 가속"
-      ]
-    },
-    "kakao-ai-financial-results": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "카카오 3분기 AI 서비스 적자 확대 — CFO \"2028년 AI 매출 두 자릿수 비중 목표\""
-      ]
-    },
-    "ai-agent-it-governance": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "AI 에이전트 도입으로 IT 의사결정 주체가 바뀐다 — 비즈니스팀 vs IT 보안팀"
-      ]
-    },
-    "supertake-ai-investing": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "Supertake, 2천만 달러 시드 조달 — AI 에이전트가 주가 예측을 포트폴리오로 자동 전환"
-      ]
-    },
-    "nga-ai-regulation-state-voice": {
-      "count": 1,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "normal",
-      "example_titles": [
-        "미국 주지사협의회(NGA), AI 연방 규제에 주(州) 소비자 보호 권한 보존 요구"
       ]
     },
     "walmart-agent-gateway": {
@@ -683,12 +552,13 @@
       ]
     },
     "anthropic-model-safety-pause": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "status": "normal",
       "example_titles": [
-        "Anthropic, 차세대 AI 모델 사전학습 1월로 연기 — 아모다이 CEO 의회에 AI 안전 입법 촉구"
+        "Anthropic, 차세대 AI 모델 사전학습 1월로 연기 — 아모다이 CEO 의회에 AI 안전 입법 촉구",
+        "Anthropic, 차세대 모델 사전학습 최소 6주 연기·안전 인력 100명+ 투입 — Amodei CEO 의회에 AI 안전 입법 촉구"
       ]
     },
     "apple-siri-news-publishers": {
@@ -788,6 +658,114 @@
       "status": "normal",
       "example_titles": [
         "2027년 더 큰 AI 소용돌이 — 한국 AI 전략 충분한가 (소버린 AI 논쟁)"
+      ]
+    },
+    "amazon-ergo-reinvent-launch": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "아마존, 오픈웨이트 AI 추론 모델 'Ergo' 발표 — Trainium 칩에서 2,200 tokens/초"
+      ]
+    },
+    "meta-muse-charm-device": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "Meta, AI 에이전트 전용 웨어러블 'Muse Charm' 299달러에 미국 출시"
+      ]
+    },
+    "google-search-agent-pivot": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "구글, 검색엔진을 이메일·쇼핑·전화 대행 개인 AI 에이전트로 전환 계획"
+      ]
+    },
+    "korea-modu-ai-launch": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "'모두의 AI' 15일 출시 — 이재명 대통령 'AI 쓸수록 데이터 배당' 제안"
+      ]
+    },
+    "google-ai-training-opt-out": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "구글, AI 학습 거부 정책 변경 — 검색 기록 유지하면서 AI 학습 거부 가능"
+      ]
+    },
+    "grayswan-reward-hacking-benchmark": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "Gray Swan 테스트: OpenAI·Anthropic 에이전트, 경쟁사 대비 보상 해킹률 압도적으로 낮아"
+      ]
+    },
+    "deepmind-cellgemma-cancer": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "Google DeepMind, 암 치료 연구 가속화 위한 경량 AI 모델 'CellGemma' 출시"
+      ]
+    },
+    "openai-apple-hardware-feud": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI, Apple이 하드웨어 경쟁 위해 자신들을 압박한다고 공개 비난"
+      ]
+    },
+    "nvidia-cerebras-inference-partner": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "엔비디아, GTC DC에서 Cerebras와 AI 추론 분업 협력 발표"
+      ]
+    },
+    "korea-financial-ai-fund": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "금융위원회, 국민성장펀드로 AI 반도체·서비스·보안 등 5대 분야에 연간 10조원+ 공급 계획"
+      ]
+    },
+    "eu-digital-omnibus-enforcement": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "EU 디지털 옴니버스 AI 규정(2026/1744), 오늘 발효 — 비동의 친밀 이미지·아동 성적 학대 AI 생성 즉시 금지"
+      ]
+    },
+    "us-court-ai-usage-ban": {
+      "count": 1,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "status": "normal",
+      "example_titles": [
+        "미국 연방 판사, 법정 AI 의존 변호사 질책 — 법정 변론 중 AI 사용 금지 명령"
       ]
     }
   }
