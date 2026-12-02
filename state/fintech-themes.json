@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "window_days": 7,
   "themes": [
     {
@@ -41,34 +41,6 @@
       ]
     },
     {
-      "keyword": "google-wallet-ios",
-      "count": 6,
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "payments-google-wallet-ios-1119",
-        "payments-google-wallet-ios-1120",
-        "payments-google-wallet-ios-1121",
-        "payments-google-wallet-ios-nfc",
-        "payments-google-wallet-ios-nfc-1124",
-        "payments-google-wallet-ios-nfc"
-      ]
-    },
-    {
-      "keyword": "us-stablecoin-bill",
-      "count": 6,
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "regulation-us-stablecoin-bill-1120",
-        "regulation-us-genius-act-1121",
-        "regulation-us-genius-act-1122",
-        "regulation-us-genius-act-stablecoin",
-        "regulation-us-genius-act-1124",
-        "regulation-us-genius-act-stablecoin"
-      ]
-    },
-    {
       "keyword": "lumepay-africa-crossborder",
       "count": 2,
       "first_seen": "2026-11-20",
@@ -93,71 +65,6 @@
         "regulation-korea-fintech-week",
         "regulation-korea-fintech-week",
         "regulation-korea-fintech-week-2026-close"
-      ]
-    },
-    {
-      "keyword": "visa-mastercard-surcharge",
-      "count": 5,
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "payments-visa-mc-surcharge-1121",
-        "payments-visa-mc-surcharge-1122",
-        "payments-visa-mc-surcharge-ruling",
-        "payments-visa-mastercard-surcharge-ruling",
-        "payments-visa-mastercard-surcharge-ruling"
-      ]
-    },
-    {
-      "keyword": "wise-swift-integration",
-      "count": 5,
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "remittance-wise-swift-1121",
-        "remittance-wise-swift-1122",
-        "remittance-wise-swift-gpi",
-        "remittance-wise-swift-gpi-integration",
-        "remittance-wise-swift-gpi-integration"
-      ]
-    },
-    {
-      "keyword": "kakaobank-southeast-asia",
-      "count": 5,
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "digital-banking-kakaobank-sea-1121",
-        "digital-banking-kakaobank-sea-1122",
-        "digital-banking-kakaobank-sea-1123",
-        "digital-banking-kakaobank-vietnam-license",
-        "digital-banking-kakaobank-southeast-asia"
-      ]
-    },
-    {
-      "keyword": "affirm-ai-underwriting",
-      "count": 5,
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "lending-affirm-ai-1121",
-        "lending-affirm-ai-1122",
-        "lending-affirm-ai-underwriting",
-        "lending-affirm-ai-credit-model",
-        "lending-affirm-ai-underwriting"
-      ]
-    },
-    {
-      "keyword": "eu-open-finance-psd3",
-      "count": 5,
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "regulation-eu-psd3-1121",
-        "regulation-eu-psd3-1122",
-        "regulation-eu-open-finance-psd3",
-        "regulation-eu-psd3-open-finance",
-        "regulation-eu-open-finance-psd3"
       ]
     },
     {
@@ -223,16 +130,6 @@
       ]
     },
     {
-      "keyword": "world-bank-remittance-2026",
-      "count": 2,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "remittance-world-bank-remittance-report-2026",
-        "remittance-world-bank-remittance-2026"
-      ]
-    },
-    {
       "keyword": "upgrade-sme-lending-ai",
       "count": 2,
       "first_seen": "2026-11-24",
@@ -250,33 +147,6 @@
       "articles": [
         "payments-coupang-woori-won-stablecoin",
         "payments-coupang-woori"
-      ]
-    },
-    {
-      "keyword": "investment-airwallex-330m-8b",
-      "count": 1,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "investment-airwallex-330m-8b"
-      ]
-    },
-    {
-      "keyword": "investment-moneris-rbc-bmo-pe-sale",
-      "count": 1,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "investment-moneris-rbc-bmo-pe-sale"
-      ]
-    },
-    {
-      "keyword": "investment-picpay-ipo-filing",
-      "count": 1,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "articles": [
-        "investment-picpay-ipo-filing"
       ]
     },
     {
@@ -313,12 +183,13 @@
     },
     {
       "keyword": "borderless-ai-stablecoin-payroll",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-03",
       "articles": [
         "remittance-borderless-ai",
-        "remittance-borderless-ai"
+        "remittance-borderless-ai",
+        "remittance-borderless-ai-1203"
       ]
     },
     {
@@ -643,11 +514,12 @@
     },
     {
       "keyword": "bedrock-agentcore-payments",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "articles": [
-        "payments-bedrock-agentcore-payments"
+        "payments-bedrock-agentcore-payments",
+        "payments-bedrock-agentcore-payments-1203"
       ]
     },
     {
@@ -679,11 +551,12 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
       "articles": [
-        "regulation-genius-act-jan2027-effective"
+        "regulation-genius-act-jan2027-effective",
+        "regulation-genius-act-jan2027-1203"
       ]
     },
     {
@@ -720,6 +593,114 @@
       "last_seen": "2026-12-02",
       "articles": [
         "investment-yuno-series-b-latam"
+      ]
+    },
+    {
+      "keyword": "korean-bank-stablecoin-issuing",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "payments-korean-bank-stablecoin-issuing-1203"
+      ]
+    },
+    {
+      "keyword": "starling-talk-to-transact",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "payments-starling-talk-to-transact-1203"
+      ]
+    },
+    {
+      "keyword": "japan-midnight-netstars-stablecoin",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "payments-japan-midnight-netstars-1203"
+      ]
+    },
+    {
+      "keyword": "apple-uk-contactless-fees",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "payments-apple-uk-contactless-1203"
+      ]
+    },
+    {
+      "keyword": "oobit-payment-links",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "payments-oobit-payment-links-1203"
+      ]
+    },
+    {
+      "keyword": "ecb-tips-india-upi",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "remittance-ecb-tips-india-upi-1203"
+      ]
+    },
+    {
+      "keyword": "cregis-boundlesspay-nigeria",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "remittance-cregis-boundlesspay-1203"
+      ]
+    },
+    {
+      "keyword": "luno-circle-africa-usdc",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "digital-banking-luno-circle-africa-1203"
+      ]
+    },
+    {
+      "keyword": "malaysia-bnm-ringgit-stablecoin",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "regulation-malaysia-bnm-ringgit-1203"
+      ]
+    },
+    {
+      "keyword": "visa-biocatch-acquisition",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "investment-visa-biocatch-1203"
+      ]
+    },
+    {
+      "keyword": "broadridge-proxymity-agm",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "investment-broadridge-proxymity-1203"
+      ]
+    },
+    {
+      "keyword": "dinaria-bvnk-latam",
+      "count": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "articles": [
+        "investment-dinaria-bvnk-1203"
       ]
     }
   ]
