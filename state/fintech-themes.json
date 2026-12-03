@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "window_days": 7,
   "themes": [
     {
@@ -38,16 +38,6 @@
         "investment-stripe-ipo-2027-roadshow",
         "investment-stripe-ipo-2027-roadshow",
         "investment-stripe"
-      ]
-    },
-    {
-      "keyword": "lumepay-africa-crossborder",
-      "count": 2,
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-26",
-      "articles": [
-        "remittance-lumepay-africa-1120",
-        "remittance-lumepay"
       ]
     },
     {
@@ -94,17 +84,6 @@
       ]
     },
     {
-      "keyword": "credit-mutuel-cyberattack",
-      "count": 3,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-26",
-      "articles": [
-        "digital-banking-credit-mutuel-cyberattack",
-        "digital-banking-credit-mutuel-cyberattack",
-        "digital-banking-credit-mutuel"
-      ]
-    },
-    {
       "keyword": "bill-tpg-takeprivate",
       "count": 6,
       "first_seen": "2026-11-24",
@@ -140,16 +119,6 @@
       ]
     },
     {
-      "keyword": "payments-coupang-woori-won-stablecoin",
-      "count": 2,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26",
-      "articles": [
-        "payments-coupang-woori-won-stablecoin",
-        "payments-coupang-woori"
-      ]
-    },
-    {
       "keyword": "payoneer-payo-occ-bank",
       "count": 6,
       "first_seen": "2026-11-26",
@@ -161,24 +130,6 @@
         "regulation-payoneer-occ-charter-1129",
         "regulation-payoneer-occ-charter-1130",
         "regulation-payoneer-occ-bank"
-      ]
-    },
-    {
-      "keyword": "tencent-sff-payments-2026",
-      "count": 1,
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "articles": [
-        "payments-tencent-sff"
-      ]
-    },
-    {
-      "keyword": "korea-digital-assets-remittance-threat",
-      "count": 1,
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "articles": [
-        "remittance-korea-survey"
       ]
     },
     {
@@ -294,14 +245,15 @@
     },
     {
       "keyword": "stablecoin-volume-2026",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-04",
       "articles": [
         "payments-stablecoin-482b-1128",
         "regulation-stablecoin-volume-q3-1129",
         "payments-stablecoin-volume-1130",
-        "payments-stablecoin-volume-2026"
+        "payments-stablecoin-volume-2026",
+        "payments-allium-stablecoin-q3"
       ]
     },
     {
@@ -382,15 +334,16 @@
     },
     {
       "keyword": "esma-mica-stablecoin-deadline",
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-04",
       "articles": [
         "regulation-esma-mica-deadline-1128",
         "regulation-esma-mica-deadline-1129",
         "regulation-esma-mica-deadline-1130",
         "regulation-esma-mica-stablecoin-deadline",
-        "regulation-esma-mica-stablecoin-deadline-1202"
+        "regulation-esma-mica-stablecoin-deadline-1202",
+        "payments-esma-mica-deadline-1204"
       ]
     },
     {
@@ -551,12 +504,13 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "articles": [
         "regulation-genius-act-jan2027-effective",
-        "regulation-genius-act-jan2027-1203"
+        "regulation-genius-act-jan2027-1203",
+        "regulation-genius-act-implementation-delay-1204"
       ]
     },
     {
@@ -701,6 +655,96 @@
       "last_seen": "2026-12-03",
       "articles": [
         "investment-dinaria-bvnk-1203"
+      ]
+    },
+    {
+      "keyword": "stripe-stablecoin-card-business",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "payments-stripe-stablecoin-card"
+      ]
+    },
+    {
+      "keyword": "fednow-crossborder-pilot",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "payments-fednow-crossborder"
+      ]
+    },
+    {
+      "keyword": "thunes-januar-acquisition",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "remittance-thunes-januar"
+      ]
+    },
+    {
+      "keyword": "tossbank-usdc-poc",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "remittance-tossbank-usdc"
+      ]
+    },
+    {
+      "keyword": "monzo-vc-round-2026",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "digital-banking-monzo-vc-round"
+      ]
+    },
+    {
+      "keyword": "abn-amro-taktile-ai-lending",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "lending-abnabamro-taktile-ai"
+      ]
+    },
+    {
+      "keyword": "lexinfintech-q3-2026",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "lending-lexinfintech-q3"
+      ]
+    },
+    {
+      "keyword": "occ-enforcement-core-banking-tech",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "regulation-occ-enforcement"
+      ]
+    },
+    {
+      "keyword": "circle-national-trust-charter",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "regulation-circle-trust-charter"
+      ]
+    },
+    {
+      "keyword": "rain-dipocket-acquisition",
+      "count": 1,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "articles": [
+        "investment-rain-dipocket"
       ]
     }
   ]
