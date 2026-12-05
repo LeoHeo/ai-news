@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "version": 1,
   "window_days": 7,
   "themes": {
@@ -34,105 +34,6 @@
         "한국 국가자격시험에서 AI 활용 부정행위 5건 적발·1건 무효 처리",
         "최교진 교육부 장관, 수능 AI 부정행위 대책 혼선 책임지고 사퇴",
         "AI 혼란이 정부에 던진 숙제 — 시험 부정행위·AI 안경 단속 미흡"
-      ]
-    },
-    "nvidia-megaspeed-china-smuggle": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "미국 금수 조치 속 엔비디아 AI 칩, 상하이 Megaspeed 연계 데이터센터서 발견"
-      ]
-    },
-    "canada-ai-compute-billion": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "캐나다, AI 컴퓨팅 접근 기금 C$10억으로 확대"
-      ]
-    },
-    "deepmind-seoul-ai-campus": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "구글 딥마인드, 서울 AI 캠퍼스 추진 — SNU·KAIST와 공동연구"
-      ]
-    },
-    "siemens-humanoid-factory-update": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "휴머노이드 로봇, 지멘스 제조라인 급식 작업 첫 운용 성공"
-      ]
-    },
-    "zuckerberg-ai-safety-company-stance": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "저커버그 \"AI 안전은 각 기업 책임, 공동 감속은 불필요\""
-      ]
-    },
-    "gates-ai-global-governance-org": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "빌 게이츠, AI 국제기구 창설 제안 — 미·중 공동 위험 관리"
-      ]
-    },
-    "tencent-hy4-flash-opensourced": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "텐센트 Hy4 Flash, 오픈소스 공개 — FP8 포함 3종 버전 제공"
-      ]
-    },
-    "enterprise-ai-agent-governance": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "기업들, AI 에이전트 신원·권한 관리 체계 구축 착수"
-      ]
-    },
-    "claude-watermark-enterprise-reaction": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "Anthropic 클로드 텍스트 워터마킹, 기업 고객 반발 촉발"
-      ]
-    },
-    "openai-gpt62-billing-correction": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "OpenAI, GPT-6.2 과금 오류 정정 — 사용자 환불 처리"
-      ]
-    },
-    "os-omni-neurips-benchmark": {
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "status": "normal",
-      "example_titles": [
-        "OS-Omni, NeurIPS 2026 발표 — 6개 플랫폼 1,200 태스크 범용 에이전트 벤치마크"
       ]
     },
     "microsoft-mai-cyber-flash": {
@@ -639,41 +540,44 @@
       ]
     },
     "google-gemini-4-live": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "status": "normal",
+      "last_seen": "2026-12-06",
+      "status": "demoted",
       "example_titles": [
-        "Google, 첫 발화 지연 0.39초 음성 AI 'Gemini 4 Live' 출시 — ElevenLabs 대비 3배 저렴"
+        "Google, 첫 발화 지연 0.39초 음성 AI 'Gemini 4 Live' 출시 — ElevenLabs 대비 3배 저렴",
+        "Google Gemini 4 Live·Live Translate 출시 — 첫 발화 지연 0.39초, ElevenLabs 대비 3배 저렴"
       ]
     },
     "minimax-m4-chinese-chips": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "status": "normal",
+      "last_seen": "2026-12-06",
+      "status": "demoted",
       "example_titles": [
         "MiniMax, 화웨이 Ascend 950DT 최적화 2.74조 파라미터 AI 모델 'M4' 공개",
-        "MiniMax, 화웨이 Ascend 950DT 최적화 2.74조 파라미터 AI 모델 'M4' 공개 — 주가 36.7% 급등"
+        "MiniMax M4, 화웨이 Ascend 950DT 최적화 2.74조 파라미터 AI 모델 공개 — 주가 36.7% 급등"
       ]
     },
     "anthropic-lattice-crypto-finding": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "normal",
       "example_titles": [
         "Anthropic, 격자 암호화의 이론적 취약점 발견 — 현행 암호 체계엔 실질 위협 없어",
-        "Anthropic, 격자 기반 암호화의 이론적 취약점 발견 — 사이버보안 업계 긴장"
+        "Anthropic, 격자 기반 암호화의 이론적 취약점 발견 — 사이버보안 업계 긴장",
+        "OpenAI·Anthropic 공동 공개: AI 모델이 격자 암호화 취약점 발견, NSA·8개 빅테크 양자내성 암호화 촉구"
       ]
     },
     "discovery-loop-jeff-dean": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "status": "normal",
+      "last_seen": "2026-12-06",
+      "status": "demoted",
       "example_titles": [
-        "전 Google 수석과학자 제프 딘의 AI 연구 자동화 스타트업 Discovery Loop, 시드 라운드에서 $12억 유치"
+        "전 Google 수석과학자 제프 딘의 AI 연구 자동화 스타트업 Discovery Loop, 시드 라운드에서 $12억 유치",
+        "전 Google 수석과학자 Jeff Dean의 AI 연구 자동화 스타트업 Discovery Loop, 시드 $1200만 유치"
       ]
     },
     "samsung-humanoid-robot-ces": {
@@ -686,39 +590,41 @@
       ]
     },
     "icecat-openai-copyright-suit": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "status": "normal",
+      "last_seen": "2026-12-06",
+      "status": "demoted",
       "example_titles": [
         "네덜란드 제품 데이터 기업 Icecat, ChatGPT 학습 데이터 무단 사용 이유로 OpenAI에 €1억5500만 소송"
       ]
     },
     "us-house-safe-ai-act": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "status": "normal",
+      "last_seen": "2026-12-06",
+      "status": "demoted",
       "example_titles": [
-        "미국 하원 소위, AI 에이전트 사이버 공격 증가 대응 청문회 — SAFE AI Act 프레임워크 발의"
+        "미국 하원 소위, AI 에이전트 사이버 공격 증가 대응 청문회 — SAFE AI Act 프레임워크 발의",
+        "미국 하원 소위, AI 에이전트 사이버공격 증가 대응 SAFE AI Act 프레임워크 발의"
       ]
     },
     "samsung-sk-hynix-earnings-outlook": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "status": "normal",
+      "last_seen": "2026-12-06",
+      "status": "demoted",
       "example_titles": [
         "삼성·SK하이닉스, AI 투자 둔화에도 실적 견조 전망 — KIS 분석"
       ]
     },
     "openai-selfimprove-high-threshold": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "normal",
       "example_titles": [
-        "OpenAI, 최신 모델이 내부 'AI 자기개선' 고위험 임계값 처음 충족"
+        "OpenAI, 최신 모델이 내부 'AI 자기개선' 고위험 임계값 처음 충족",
+        "OpenAI 최신 모델, 준비성 프레임워크 'High' 자기개선 임계값 최초 충족"
       ]
     },
     "openai-q4-revenue-miss": {
@@ -731,30 +637,59 @@
       ]
     },
     "bytedance-brazil-dc-loan-freeze": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "normal",
       "example_titles": [
-        "미국 칩 수출규제로 브라질 블랙리스트 지정 — 은행들이 ByteDance 12억 달러 데이터센터 대출 동결"
+        "미국 칩 수출규제로 브라질 블랙리스트 지정 — 은행들이 ByteDance 12억 달러 데이터센터 대출 동결",
+        "미국 칩 규제로 브라질 블랙리스트 지정 — ByteDance 데이터센터 대출 $12억 동결"
       ]
     },
     "asia-banks-aidc-chip-curbs": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "normal",
       "example_titles": [
-        "아시아 은행들, 미국 칩 규제 강화 후 AI 데이터센터 대출 심사 강화"
+        "아시아 은행들, 미국 칩 규제 강화 후 AI 데이터센터 대출 심사 강화",
+        "Citigroup·ING·UOB, 미국 칩 수출규제 후 AI 데이터센터 대출 심사 강화"
       ]
     },
     "ny-ai-chatbot-toy-ban": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "normal",
       "example_titles": [
         "뉴욕 주지사, AI 챗봇 탑재 아동 완구 금지법 서명 — Amazon도 AI 완구 대거 철수"
+      ]
+    },
+    "3m-aws-agentic-rollout": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "normal",
+      "example_titles": [
+        "3M, AWS를 'Strategic Agentic AI 공급사'로 지정 — 임직원 3만 명에 AI 에이전트 도입"
+      ]
+    },
+    "neurips-2026-sydney": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "normal",
+      "example_titles": [
+        "NeurIPS 2026 시드니 개막 — Google 121편 수록·첫 멀티허브 개최(애틀랜타·파리 동시)"
+      ]
+    },
+    "aws-ai-security-800pct": {
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "normal",
+      "example_titles": [
+        "AWS 보안 리포트: 2026년 AI 소프트웨어 대상 해킹 800% 급증 — AI 에이전트 12.7분에 94단계 공격"
       ]
     }
   }
