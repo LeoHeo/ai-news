@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "window_days": 7,
   "themes": [
     {
@@ -22,23 +22,6 @@
         "digital-banking-tosspayments-viva-delay-1129",
         "digital-banking-tosspayments-viva-merger-1130",
         "digital-banking-tosspayments-viva-merger"
-      ]
-    },
-    {
-      "keyword": "korea-fintech-week-2026",
-      "count": 9,
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-28",
-      "articles": [
-        "regulation-korea-fintech-week-1120",
-        "regulation-korea-fintech-week",
-        "regulation-korea-fintech-week",
-        "regulation-korea-fintech-week-2026",
-        "regulation-korea-fintech-week-2026-1124",
-        "regulation-korea-fintech-week-2026",
-        "regulation-korea-fintech-week",
-        "regulation-korea-fintech-week",
-        "regulation-korea-fintech-week-2026-close"
       ]
     },
     {
@@ -163,15 +146,6 @@
       ]
     },
     {
-      "keyword": "asean3-crossborder-payments",
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "articles": [
-        "remittance-asean3-crossborder-1128"
-      ]
-    },
-    {
       "keyword": "mtn-africa-bank-license",
       "count": 4,
       "first_seen": "2026-11-28",
@@ -181,15 +155,6 @@
         "digital-banking-mtn-bank-license-1129",
         "remittance-mtn-bank-license-1130",
         "remittance-mtn-africa-bank-license"
-      ]
-    },
-    {
-      "keyword": "fnb-globba-anniversary",
-      "count": 1,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
-      "articles": [
-        "remittance-fnb-globba-1128"
       ]
     },
     {
@@ -398,13 +363,14 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
-        "regulation-genius-act-implementation"
+        "regulation-genius-act-implementation",
+        "regulation-genius-act-jan2027-effective"
       ]
     },
     {
@@ -552,123 +518,6 @@
       ]
     },
     {
-      "keyword": "mastercard-krungthai-agentic-payments",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "payments-krungthai-mastercard-agentic"
-      ]
-    },
-    {
-      "keyword": "stripe-stablecoin-card-business",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "payments-stripe-stablecoin-card"
-      ]
-    },
-    {
-      "keyword": "fednow-crossborder-pilot",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "payments-fednow-crossborder"
-      ]
-    },
-    {
-      "keyword": "tossbank-usdc-poc",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "remittance-tossbank-usdc-poc"
-      ]
-    },
-    {
-      "keyword": "aracore-bloquo-pix-stablecoin",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "remittance-aracore-bloquo-pix"
-      ]
-    },
-    {
-      "keyword": "mercado-pago-argentina-bank-license",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "digital-banking-mercado-pago-argentina-bank"
-      ]
-    },
-    {
-      "keyword": "monzo-vc-round-2026",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "digital-banking-monzo-vc-round"
-      ]
-    },
-    {
-      "keyword": "abn-amro-taktile-ai-lending",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "lending-abn-amro-taktile-ai"
-      ]
-    },
-    {
-      "keyword": "circle-national-trust-charter",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "regulation-circle-national-trust"
-      ]
-    },
-    {
-      "keyword": "eu-psd3-psr-vote",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "regulation-eu-psd3-psr-plenary"
-      ]
-    },
-    {
-      "keyword": "stitch-invenfin-africa",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "investment-stitch-invenfin"
-      ]
-    },
-    {
-      "keyword": "noah-catena-ai-agent-payments",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "payments-noah-catena-ai-agent"
-      ]
-    },
-    {
-      "keyword": "chatgpt-wallet-card-network",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "payments-chatgpt-wallet-amex"
-      ]
-    },
-    {
       "keyword": "thunes-januar-acquisition",
       "count": 1,
       "first_seen": "2026-12-04",
@@ -702,6 +551,170 @@
       "last_seen": "2026-12-04",
       "articles": [
         "investment-rain-dipocket-1204"
+      ]
+    },
+    {
+      "keyword": "stripe-stablecoin-card-business",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "payments-stripe-stablecoin-card",
+        "payments-stripe-stablecoin-card-business"
+      ]
+    },
+    {
+      "keyword": "mastercard-krungthai-agentic-payments",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "payments-krungthai-mastercard-agentic",
+        "payments-mastercard-krungthai-agentic-payments"
+      ]
+    },
+    {
+      "keyword": "fednow-crossborder-pilot",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "payments-fednow-crossborder",
+        "payments-fednow-crossborder-pilot"
+      ]
+    },
+    {
+      "keyword": "noah-catena-ai-agent-payments",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "payments-noah-catena-ai-agent",
+        "payments-noah-catena-ai-agent-payments"
+      ]
+    },
+    {
+      "keyword": "tossbank-usdc-poc",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "remittance-tossbank-usdc-poc",
+        "remittance-tossbank-usdc-poc"
+      ]
+    },
+    {
+      "keyword": "aracore-bloquo-pix-stablecoin",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "remittance-aracore-bloquo-pix",
+        "remittance-aracore-bloquo-pix-1206"
+      ]
+    },
+    {
+      "keyword": "mercado-pago-argentina-bank-license",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "digital-banking-mercado-pago-argentina-bank",
+        "digital-banking-mercado-pago-argentina-bank-1206"
+      ]
+    },
+    {
+      "keyword": "monzo-vc-round-2026",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "digital-banking-monzo-vc-round",
+        "digital-banking-monzo-vc-round-2026"
+      ]
+    },
+    {
+      "keyword": "abn-amro-taktile-ai-lending",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "lending-abn-amro-taktile-ai",
+        "lending-abn-amro-taktile-ai-lending"
+      ]
+    },
+    {
+      "keyword": "circle-national-trust-charter",
+      "count": 1,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "articles": [
+        "regulation-circle-national-trust"
+      ]
+    },
+    {
+      "keyword": "eu-psd3-psr-vote",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "regulation-eu-psd3-psr-plenary",
+        "regulation-eu-psd3-psr-vote"
+      ]
+    },
+    {
+      "keyword": "stitch-invenfin-africa",
+      "count": 2,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "investment-stitch-invenfin",
+        "investment-stitch-invenfin-africa"
+      ]
+    },
+    {
+      "keyword": "chatgpt-wallet-card-network",
+      "count": 1,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "articles": [
+        "payments-chatgpt-wallet-amex"
+      ]
+    },
+    {
+      "keyword": "payoneer-stablecoin-launch",
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "remittance-payoneer-stablecoin-launch"
+      ]
+    },
+    {
+      "keyword": "korea-internet-banks-foreign-competition",
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "digital-banking-korea-internet-banks-foreign-competition"
+      ]
+    },
+    {
+      "keyword": "ecb-digital-euro-sepa-rtp",
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "regulation-ecb-digital-euro-sepa-rtp"
+      ]
+    },
+    {
+      "keyword": "fintech-weekly-deals-1206",
+      "count": 1,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "articles": [
+        "investment-fintech-weekly-deals-1206"
       ]
     }
   ]
