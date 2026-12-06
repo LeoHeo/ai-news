@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "window_days": 7,
   "themes": [
     {
@@ -40,15 +40,16 @@
     },
     {
       "keyword": "bill-tpg-takeprivate",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-07",
       "articles": [
         "investment-bill-tpg-6b-takeprivate",
         "investment-bill-tpg-6b-takeprivate",
         "investment-bill-tpg-1128",
         "investment-bill-tpg-1129",
         "investment-bill-tpg-1130",
+        "investment-bill-tpg-takeprivate",
         "investment-bill-tpg-takeprivate"
       ]
     },
@@ -251,15 +252,6 @@
       ]
     },
     {
-      "keyword": "wise-gotyme-philippines",
-      "count": 1,
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
-      "articles": [
-        "remittance-wise-gotyme-1129"
-      ]
-    },
-    {
       "keyword": "tamara-sandp-rating",
       "count": 3,
       "first_seen": "2026-11-29",
@@ -363,14 +355,15 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
         "regulation-genius-act-implementation",
-        "regulation-genius-act-jan2027-effective"
+        "regulation-genius-act-jan2027-effective",
+        "regulation-genius-act-jan2027"
       ]
     },
     {
@@ -384,10 +377,11 @@
     },
     {
       "keyword": "ziina-series-b-mena",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-07",
       "articles": [
+        "investment-ziina-series-b-mena",
         "investment-ziina-series-b-mena"
       ]
     },
@@ -555,11 +549,12 @@
     },
     {
       "keyword": "stripe-stablecoin-card-business",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "articles": [
         "payments-stripe-stablecoin-card",
+        "payments-stripe-stablecoin-card-business",
         "payments-stripe-stablecoin-card-business"
       ]
     },
@@ -575,11 +570,12 @@
     },
     {
       "keyword": "fednow-crossborder-pilot",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "articles": [
         "payments-fednow-crossborder",
+        "payments-fednow-crossborder-pilot",
         "payments-fednow-crossborder-pilot"
       ]
     },
@@ -594,11 +590,21 @@
       ]
     },
     {
-      "keyword": "tossbank-usdc-poc",
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "keyword": "stablecoin-infrastructure-battleground",
+      "count": 1,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
       "articles": [
+        "payments-stablecoin-infrastructure-battleground"
+      ]
+    },
+    {
+      "keyword": "tossbank-usdc-poc",
+      "count": 3,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-07",
+      "articles": [
+        "remittance-tossbank-usdc-poc",
         "remittance-tossbank-usdc-poc",
         "remittance-tossbank-usdc-poc"
       ]
@@ -621,6 +627,15 @@
       "articles": [
         "digital-banking-mercado-pago-argentina-bank",
         "digital-banking-mercado-pago-argentina-bank-1206"
+      ]
+    },
+    {
+      "keyword": "qivalis-mica-euro-consortium",
+      "count": 1,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "articles": [
+        "digital-banking-qivalis-mica-euro-consortium"
       ]
     },
     {
@@ -654,11 +669,12 @@
     },
     {
       "keyword": "eu-psd3-psr-vote",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "articles": [
         "regulation-eu-psd3-psr-plenary",
+        "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-psr-vote"
       ]
     },
@@ -683,10 +699,11 @@
     },
     {
       "keyword": "payoneer-stablecoin-launch",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "articles": [
+        "remittance-payoneer-stablecoin-launch",
         "remittance-payoneer-stablecoin-launch"
       ]
     },
@@ -710,10 +727,11 @@
     },
     {
       "keyword": "fintech-weekly-deals-1206",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "articles": [
+        "investment-fintech-weekly-deals-1206",
         "investment-fintech-weekly-deals-1206"
       ]
     }
