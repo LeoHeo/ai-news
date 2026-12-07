@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "version": 1,
   "window_days": 7,
   "themes": {
@@ -37,13 +37,96 @@
       ]
     },
     "neurips-2026-sydney": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
-      "status": "normal",
+      "last_seen": "2026-12-08",
+      "status": "demoted",
       "example_titles": [
         "NeurIPS 2026 시드니 개막 — Google 121편 수록·첫 멀티허브 개최(애틀랜타·파리 동시)",
-        "NeurIPS 2026 시드니 2일차 — Google 121편 발표·멀티허브 개막"
+        "NeurIPS 2026 시드니 2일차 — Google 121편 발표·멀티허브 개막",
+        "NeurIPS 2026: Nvidia Nemotron-Cascade 14B, 도메인별 순차 RL로 메인트랙 최우수 논문상"
+      ]
+    },
+    "arc-prize-2026-results": {
+      "count": 1,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "ARC Prize 2026: Yi-Chia Chen의 Fields Model, ARC-AGI-2 그랜드 프라이즈 수상 — 비공개 평가 91.25%"
+      ]
+    },
+    "fbi-ai-autonomous-cyberattack": {
+      "count": 1,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "FBI, AI 자율 사이버공격 프레임워크 ARTEX 전 세계 조직에 경보 발령"
+      ]
+    },
+    "apple-ai-agent-storefront": {
+      "count": 1,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "Apple, Siri AI 앱 에이전트 App Store 허용 계획 추진 — iOS 27.3 Developer Preview 공개"
+      ]
+    },
+    "gemini-4-krypton-cobalt-leak": {
+      "count": 1,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "Google AI Studio서 Gemini 4 'Cobalt' 4K 영상·추론 모델 식별자 발견"
+      ]
+    },
+    "california-ai-customer-service-law": {
+      "count": 1,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "캘리포니아 AB 1609, 1월 발효 임박 — 대형 기업 AI 고객서비스 봇 \"인간 행세\" 금지"
+      ]
+    },
+    "stargate-korea-stalled": {
+      "count": 1,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "Stargate Korea, 발표 1년째 삼성·SK 모두 \"확정된 것 없다\" — OpenAI는 연내 업데이트 약속"
+      ]
+    },
+    "jpmorgan-chase-ai-agents": {
+      "count": 1,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "JPMorgan Chase, AI 에이전트의 Chase 카드번호 직접 사용 차단 — 공식 결제 통합 협의 착수"
+      ]
+    },
+    "california-ai-human-control-act": {
+      "count": 1,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "캘리포니아 AG 봉타, 연방 AI 선점 입법 차단 촉구 — 주(州) 차원 AI 소비자 보호 수호"
+      ]
+    },
+    "uk-spy-ai-catastrophic-warning": {
+      "count": 2,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
+      "status": "normal",
+      "example_titles": [
+        "영국 정보국장, 도하포럼서 AI '파국적 위험' 경고 — G20 의장국 역할로 국제 협력 촉구",
+        "영국 MI5 국장, AI로 가능해진 생물무기·드론 테러 경고 — AI 위협 평가 센터 신설"
       ]
     },
     "google-gemini4-neon-search": {
@@ -89,15 +172,6 @@
       "status": "normal",
       "example_titles": [
         "Nvidia CEO \"AI 인프라, 학습→추론으로 전환 중 — Vera Rubin, Blackwell 대비 35배 처리량\""
-      ]
-    },
-    "uk-spy-ai-catastrophic-warning": {
-      "count": 1,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "status": "normal",
-      "example_titles": [
-        "영국 정보국장, 도하포럼서 AI '파국적 위험' 경고 — G20 의장국 역할로 국제 협력 촉구"
       ]
     },
     "google-gemini-4-live": {
