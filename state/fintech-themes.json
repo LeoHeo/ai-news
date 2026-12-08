@@ -1,29 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "window_days": 7,
   "themes": [
-    {
-      "keyword": "tosspayments-viva-merger",
-      "count": 13,
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "investment-tosspayments",
-        "investment-tosspayments-1110",
-        "investment-tosspayments-1111",
-        "investment-tosspayments-1112",
-        "investment-tosspayments-1113",
-        "investment-tosspayments-1115",
-        "investment-tosspayments-merger",
-        "digital-banking-tosspayments-viva-merger",
-        "digital-banking-tosspayments-viva",
-        "digital-banking-tosspayments-viva-delay-1128",
-        "digital-banking-tosspayments-viva-delay-1129",
-        "digital-banking-tosspayments-viva-merger-1130",
-        "digital-banking-tosspayments-viva-merger"
-      ]
-    },
     {
       "keyword": "bill-tpg-takeprivate",
       "count": 7,
@@ -52,54 +31,6 @@
       ]
     },
     {
-      "keyword": "stablecoin-walled-gardens",
-      "count": 4,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "payments-stablecoin-walled-gardens-1128",
-        "regulation-bcg-stablecoin-silos-1129",
-        "payments-stablecoin-walled-gardens-1130",
-        "payments-stablecoin-walled-gardens"
-      ]
-    },
-    {
-      "keyword": "mtn-africa-bank-license",
-      "count": 4,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "remittance-mtn-bank-license-1128",
-        "digital-banking-mtn-bank-license-1129",
-        "remittance-mtn-bank-license-1130",
-        "remittance-mtn-africa-bank-license"
-      ]
-    },
-    {
-      "keyword": "revolut-115b-valuation",
-      "count": 4,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "digital-banking-revolut-115b-1128",
-        "digital-banking-revolut-115b-1129",
-        "digital-banking-revolut-115b-1130",
-        "digital-banking-revolut-115b-valuation"
-      ]
-    },
-    {
-      "keyword": "eu-fida-open-finance-withdrawal",
-      "count": 4,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "regulation-eu-fida-withdrawal-1128",
-        "regulation-eu-fida-withdrawal-1129",
-        "regulation-eu-fida-withdrawal-1130",
-        "regulation-eu-fida-open-finance-withdrawal"
-      ]
-    },
-    {
       "keyword": "esma-mica-stablecoin-deadline",
       "count": 6,
       "first_seen": "2026-11-28",
@@ -111,106 +42,6 @@
         "regulation-esma-mica-stablecoin-deadline",
         "regulation-esma-mica-stablecoin-deadline-1202",
         "regulation-esma-mica-stablecoin-deadline"
-      ]
-    },
-    {
-      "keyword": "nuvei-payoneer-acquisition",
-      "count": 4,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "investment-nuvei-payoneer-1128",
-        "investment-nuvei-payoneer-1129",
-        "digital-banking-nuvei-payoneer-1130",
-        "digital-banking-nuvei-payoneer-acquisition"
-      ]
-    },
-    {
-      "keyword": "imprint-cobranded-funding",
-      "count": 4,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "investment-imprint-130m-1128",
-        "investment-imprint-130m-1129",
-        "investment-imprint-130m-1130",
-        "investment-imprint-cobranded-funding"
-      ]
-    },
-    {
-      "keyword": "asean-defa-crossborder",
-      "count": 3,
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "remittance-asean-defa-1129",
-        "remittance-asean-defa-1130",
-        "remittance-asean-defa-crossborder"
-      ]
-    },
-    {
-      "keyword": "tamara-sandp-rating",
-      "count": 3,
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "lending-tamara-sandp-1129",
-        "lending-tamara-sandp-1130",
-        "lending-tamara-sandp-rating"
-      ]
-    },
-    {
-      "keyword": "hsbc-redcoin-stablecoin",
-      "count": 1,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "payments-hsbc-redcoin"
-      ]
-    },
-    {
-      "keyword": "binance-tether-bhutan",
-      "count": 1,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "payments-binance-tether-bhutan"
-      ]
-    },
-    {
-      "keyword": "latam-stablecoin-payments",
-      "count": 1,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "remittance-latam-stablecoin"
-      ]
-    },
-    {
-      "keyword": "korea-fsc-digital-asset-act",
-      "count": 1,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "regulation-korea-fsc-digital-asset-act"
-      ]
-    },
-    {
-      "keyword": "vanguard-altruist-acquisition",
-      "count": 1,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "investment-vanguard-altruist-acquisition"
-      ]
-    },
-    {
-      "keyword": "fal-bessemer-ai-fintech",
-      "count": 1,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "articles": [
-        "investment-fal-series-f-bessemer"
       ]
     },
     {
@@ -252,16 +83,17 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
         "regulation-genius-act-implementation",
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027",
-        "regulation-genius-act-jan2027"
+        "regulation-genius-act-jan2027",
+        "regulation-genius-act-occ-final-1209"
       ]
     },
     {
@@ -470,14 +302,15 @@
     },
     {
       "keyword": "fednow-crossborder-pilot",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "articles": [
         "payments-fednow-crossborder",
         "payments-fednow-crossborder-pilot",
         "payments-fednow-crossborder-pilot",
-        "payments-fednow-crossborder"
+        "payments-fednow-crossborder",
+        "payments-fednow-crossborder-1209"
       ]
     },
     {
@@ -543,13 +376,14 @@
     },
     {
       "keyword": "monzo-vc-round-2026",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "articles": [
         "digital-banking-monzo-vc-round",
         "digital-banking-monzo-vc-round-2026",
-        "investment-monzo-vc-round"
+        "investment-monzo-vc-round",
+        "digital-banking-monzo-vc-round-1209"
       ]
     },
     {
@@ -573,14 +407,15 @@
     },
     {
       "keyword": "eu-psd3-psr-vote",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "articles": [
         "regulation-eu-psd3-psr-plenary",
         "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-psr-vote",
-        "regulation-eu-psd3-psr-vote"
+        "regulation-eu-psd3-psr-vote",
+        "regulation-eu-psd3-econ-1209"
       ]
     },
     {
@@ -604,23 +439,25 @@
     },
     {
       "keyword": "payoneer-stablecoin-launch",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "articles": [
         "remittance-payoneer-stablecoin-launch",
         "remittance-payoneer-stablecoin-launch",
-        "remittance-payoneer-stablecoin-launch"
+        "remittance-payoneer-stablecoin-launch",
+        "payments-payoneer-stablecoin-1209"
       ]
     },
     {
       "keyword": "korea-internet-banks-foreign-competition",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "articles": [
         "digital-banking-korea-internet-banks-foreign-competition",
-        "digital-banking-korea-internet-banks-foreign"
+        "digital-banking-korea-internet-banks-foreign",
+        "digital-banking-kbank-foreign-residents-1209"
       ]
     },
     {
@@ -662,11 +499,12 @@
     },
     {
       "keyword": "revolut-france-banking-license",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "articles": [
-        "digital-banking-revolut-france-license"
+        "digital-banking-revolut-france-license",
+        "digital-banking-revolut-france-1209"
       ]
     },
     {
@@ -698,11 +536,12 @@
     },
     {
       "keyword": "picpay-brazil-ipo",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "articles": [
-        "investment-picpay-brazil-ipo"
+        "investment-picpay-brazil-ipo",
+        "investment-picpay-brazil-ipo-1209"
       ]
     },
     {
@@ -712,6 +551,42 @@
       "last_seen": "2026-12-08",
       "articles": [
         "investment-redotpay-ipo-plan"
+      ]
+    },
+    {
+      "keyword": "payward-occ-national-trust",
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "articles": [
+        "regulation-payward-occ-national-trust-1209"
+      ]
+    },
+    {
+      "keyword": "occ-banks-vc-fintech-investment",
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "articles": [
+        "regulation-occ-banks-vc-fintech-1209"
+      ]
+    },
+    {
+      "keyword": "uphold-dlt-finance-acquisition",
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "articles": [
+        "investment-uphold-dlt-finance-1209"
+      ]
+    },
+    {
+      "keyword": "sweetpay-margus-pos-funding",
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "articles": [
+        "investment-sweetpay-margus-1209"
       ]
     }
   ]
