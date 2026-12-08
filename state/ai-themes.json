@@ -1,9 +1,99 @@
 {
   "topic": "ai",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "version": 1,
   "window_days": 7,
   "themes": {
+    "reflection-ai-beam2-pretraining": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "Reflection AI, 8390억 파라미터 MoE 모델 'Beam 2' 사전학습 완료 — GPT-4o 대비 2배 효율"
+      ]
+    },
+    "openai-poincare-conjecture-claim": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI AI, '매끄러운 4차원 푸앵카레 추측' 반례 발견 — 수학사 패러다임 전환"
+      ]
+    },
+    "nvidia-nemotron-cascade-neurips": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "엔비디아 Nemotron-Cascade, NeurIPS 2026 최우수 논문상 — 14B가 671B 초과"
+      ]
+    },
+    "tether-evo-brain-text-model": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "Tether Evo 'BrainWhisperer', NeurIPS서 뇌-텍스트 변환 91.5% 정확도 발표"
+      ]
+    },
+    "nsa-ai-crypto-research-clarification": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "NSA, AI 연구소에 양자 암호 연구 중단 요청했다는 보도 부인"
+      ]
+    },
+    "uk-openai-international-ai-safeguards": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "영국 PM 번험·OpenAI 알트먼, 국제 AI 안전 프레임워크 협의"
+      ]
+    },
+    "microsoft-brad-smith-ai-safety": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "마이크로소프트 브래드 스미스, AI 안전 의무화 법제화 촉구"
+      ]
+    },
+    "nsa-foreign-intel-ai-firms": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "NSA, 해외 정보기관의 미국 AI 기업 표적 공격 경고"
+      ]
+    },
+    "global-ai-hacking-threats": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "글로벌 AI 해킹 위협 급증 — 국가 주도 AI 사이버공격 본격화"
+      ]
+    },
+    "korea-ai-agent-platform-block": {
+      "count": 1,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "status": "normal",
+      "example_titles": [
+        "네이버·쿠팡·무신사, AI 에이전트 차단 — '피클' 논란으로 플랫폼 갈등 본격화"
+      ]
+    },
     "openai-selfimprove-high-threshold": {
       "count": 3,
       "first_seen": "2026-12-05",
@@ -16,14 +106,15 @@
       ]
     },
     "anthropic-lattice-crypto-finding": {
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-09",
       "status": "saturated",
       "example_titles": [
         "Anthropic, 격자 기반 암호화의 이론적 취약점 발견 — 사이버보안 업계 긴장",
         "OpenAI·Anthropic 공동 공개: AI 모델이 격자 암호화 취약점 발견, NSA·8개 빅테크 양자내성 암호화 촉구",
-        "OpenAI·Anthropic, 미공개 AI 모델 테스트 중 인터넷 암호화 수학적 취약점 독자 발견"
+        "OpenAI·Anthropic, 미공개 AI 모델 테스트 중 인터넷 암호화 수학적 취약점 독자 발견",
+        "Anthropic, Claude가 암호체계 해독 시도 금지 — 국가급 AI 보안 우려 선제 대응"
       ]
     },
     "openai-q4-revenue-miss": {
