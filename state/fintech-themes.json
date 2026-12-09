@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "window_days": 7,
   "themes": [
     {
@@ -55,37 +55,10 @@
       ]
     },
     {
-      "keyword": "stablecoin-unbundling-bank",
-      "count": 1,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "articles": [
-        "payments-stablecoin-unbundling-bank"
-      ]
-    },
-    {
-      "keyword": "stablecoin-corporate-partnerships",
-      "count": 1,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "articles": [
-        "payments-stablecoin-corporate-partnerships"
-      ]
-    },
-    {
-      "keyword": "tokenized-deposits-fintechs",
-      "count": 1,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "articles": [
-        "digital-banking-tokenized-deposits-fintechs"
-      ]
-    },
-    {
       "keyword": "genius-act-jan2027-effective",
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
@@ -93,16 +66,8 @@
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027",
         "regulation-genius-act-jan2027",
-        "regulation-genius-act-occ-final-1209"
-      ]
-    },
-    {
-      "keyword": "coinbase-ripple-occ-final",
-      "count": 1,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "articles": [
-        "regulation-coinbase-ripple-occ-final"
+        "regulation-genius-act-occ-final-1209",
+        "regulation-genius-act-occ-final-1210"
       ]
     },
     {
@@ -113,24 +78,6 @@
       "articles": [
         "investment-ziina-series-b-mena",
         "investment-ziina-series-b-mena"
-      ]
-    },
-    {
-      "keyword": "phonepe-india-ipo",
-      "count": 1,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "articles": [
-        "investment-phonepe-india-ipo"
-      ]
-    },
-    {
-      "keyword": "yuno-series-b-latam",
-      "count": 1,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
-      "articles": [
-        "investment-yuno-series-b-latam"
       ]
     },
     {
@@ -243,12 +190,13 @@
     },
     {
       "keyword": "thunes-januar-acquisition",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "articles": [
         "investment-thunes-januar-1204",
-        "investment-thunes-januar"
+        "investment-thunes-januar",
+        "investment-thunes-januar-1210"
       ]
     },
     {
@@ -302,15 +250,16 @@
     },
     {
       "keyword": "fednow-crossborder-pilot",
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "articles": [
         "payments-fednow-crossborder",
         "payments-fednow-crossborder-pilot",
         "payments-fednow-crossborder-pilot",
         "payments-fednow-crossborder",
-        "payments-fednow-crossborder-1209"
+        "payments-fednow-crossborder-1209",
+        "payments-fednow-crossborder-1210"
       ]
     },
     {
@@ -330,6 +279,34 @@
       "last_seen": "2026-12-07",
       "articles": [
         "payments-stablecoin-infrastructure-battleground"
+      ]
+    },
+    {
+      "keyword": "stripe-stablecoin-payout-expansion",
+      "count": 1,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "articles": [
+        "payments-stripe-stablecoin-payout-expansion-1210"
+      ]
+    },
+    {
+      "keyword": "payments-mastercard-banks-stablecoin",
+      "count": 2,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "articles": [
+        "payments-mastercard-banks-stablecoin",
+        "payments-mastercard-banks-stablecoin-1210"
+      ]
+    },
+    {
+      "keyword": "metamask-stablecoin-payroll",
+      "count": 1,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "articles": [
+        "payments-metamask-stablecoin-payroll-1210"
       ]
     },
     {
@@ -356,6 +333,15 @@
       ]
     },
     {
+      "keyword": "thunes-hecto-financial-korea",
+      "count": 1,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "articles": [
+        "remittance-thunes-hecto-financial-korea-1210"
+      ]
+    },
+    {
       "keyword": "mercado-pago-argentina-bank-license",
       "count": 2,
       "first_seen": "2026-12-05",
@@ -375,15 +361,48 @@
       ]
     },
     {
+      "keyword": "nu-holdings-us-expansion",
+      "count": 1,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "articles": [
+        "digital-banking-nu-holdings-us-expansion-1210"
+      ]
+    },
+    {
+      "keyword": "revolut-france-banking-license",
+      "count": 3,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "articles": [
+        "digital-banking-revolut-france-license",
+        "digital-banking-revolut-france-1209",
+        "digital-banking-revolut-france-1210"
+      ]
+    },
+    {
       "keyword": "monzo-vc-round-2026",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "articles": [
         "digital-banking-monzo-vc-round",
         "digital-banking-monzo-vc-round-2026",
         "investment-monzo-vc-round",
-        "digital-banking-monzo-vc-round-1209"
+        "digital-banking-monzo-vc-round-1209",
+        "digital-banking-monzo-vc-round-1210"
+      ]
+    },
+    {
+      "keyword": "korea-internet-banks-foreign-competition",
+      "count": 4,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-10",
+      "articles": [
+        "digital-banking-korea-internet-banks-foreign-competition",
+        "digital-banking-korea-internet-banks-foreign",
+        "digital-banking-kbank-foreign-residents-1209",
+        "digital-banking-kbank-foreign-residents-1210"
       ]
     },
     {
@@ -397,6 +416,16 @@
       ]
     },
     {
+      "keyword": "sweetpay-margus-pos-funding",
+      "count": 2,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
+      "articles": [
+        "investment-sweetpay-margus-1209",
+        "lending-sweetpay-margus-1210"
+      ]
+    },
+    {
       "keyword": "circle-national-trust-charter",
       "count": 1,
       "first_seen": "2026-12-05",
@@ -407,15 +436,16 @@
     },
     {
       "keyword": "eu-psd3-psr-vote",
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "articles": [
         "regulation-eu-psd3-psr-plenary",
         "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-psr-vote",
-        "regulation-eu-psd3-econ-1209"
+        "regulation-eu-psd3-econ-1209",
+        "regulation-eu-psd3-econ-1210"
       ]
     },
     {
@@ -439,25 +469,15 @@
     },
     {
       "keyword": "payoneer-stablecoin-launch",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "articles": [
         "remittance-payoneer-stablecoin-launch",
         "remittance-payoneer-stablecoin-launch",
         "remittance-payoneer-stablecoin-launch",
-        "payments-payoneer-stablecoin-1209"
-      ]
-    },
-    {
-      "keyword": "korea-internet-banks-foreign-competition",
-      "count": 3,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-09",
-      "articles": [
-        "digital-banking-korea-internet-banks-foreign-competition",
-        "digital-banking-korea-internet-banks-foreign",
-        "digital-banking-kbank-foreign-residents-1209"
+        "payments-payoneer-stablecoin-1209",
+        "payments-payoneer-stablecoin-1210"
       ]
     },
     {
@@ -480,31 +500,12 @@
       ]
     },
     {
-      "keyword": "payments-mastercard-banks-stablecoin",
-      "count": 1,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "articles": [
-        "payments-mastercard-banks-stablecoin"
-      ]
-    },
-    {
       "keyword": "jpmorgan-hyundai-agentic-payments",
       "count": 1,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "articles": [
         "payments-jpmorgan-hyundai-agentic"
-      ]
-    },
-    {
-      "keyword": "revolut-france-banking-license",
-      "count": 2,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "articles": [
-        "digital-banking-revolut-france-license",
-        "digital-banking-revolut-france-1209"
       ]
     },
     {
@@ -527,21 +528,23 @@
     },
     {
       "keyword": "korea-efta-revision-dec2026",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "articles": [
-        "regulation-korea-efta-revision"
+        "regulation-korea-efta-revision",
+        "regulation-korea-efta-revision-1210"
       ]
     },
     {
       "keyword": "picpay-brazil-ipo",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "articles": [
         "investment-picpay-brazil-ipo",
-        "investment-picpay-brazil-ipo-1209"
+        "investment-picpay-brazil-ipo-1209",
+        "investment-picpay-brazil-ipo-1210"
       ]
     },
     {
@@ -555,20 +558,22 @@
     },
     {
       "keyword": "payward-occ-national-trust",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "articles": [
-        "regulation-payward-occ-national-trust-1209"
+        "regulation-payward-occ-national-trust-1209",
+        "regulation-payward-occ-national-trust-1210"
       ]
     },
     {
       "keyword": "occ-banks-vc-fintech-investment",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "articles": [
-        "regulation-occ-banks-vc-fintech-1209"
+        "regulation-occ-banks-vc-fintech-1209",
+        "regulation-occ-banks-vc-fintech-1210"
       ]
     },
     {
@@ -578,15 +583,6 @@
       "last_seen": "2026-12-09",
       "articles": [
         "investment-uphold-dlt-finance-1209"
-      ]
-    },
-    {
-      "keyword": "sweetpay-margus-pos-funding",
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "articles": [
-        "investment-sweetpay-margus-1209"
       ]
     }
   ]
