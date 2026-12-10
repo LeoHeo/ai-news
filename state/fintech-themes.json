@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "window_days": 7,
   "themes": [
     {
@@ -45,20 +45,10 @@
       ]
     },
     {
-      "keyword": "bedrock-agentcore-payments",
-      "count": 2,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "payments-bedrock-agentcore-payments",
-        "payments-bedrock-agentcore-payments-1203"
-      ]
-    },
-    {
       "keyword": "genius-act-jan2027-effective",
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
@@ -67,7 +57,8 @@
         "regulation-genius-act-jan2027",
         "regulation-genius-act-jan2027",
         "regulation-genius-act-occ-final-1209",
-        "regulation-genius-act-occ-final-1210"
+        "regulation-genius-act-occ-final-1210",
+        "regulation-fdic-genius-act-final"
       ]
     },
     {
@@ -78,114 +69,6 @@
       "articles": [
         "investment-ziina-series-b-mena",
         "investment-ziina-series-b-mena"
-      ]
-    },
-    {
-      "keyword": "korean-bank-stablecoin-issuing",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "payments-korean-bank-stablecoin-issuing-1203"
-      ]
-    },
-    {
-      "keyword": "starling-talk-to-transact",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "payments-starling-talk-to-transact-1203"
-      ]
-    },
-    {
-      "keyword": "japan-midnight-netstars-stablecoin",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "payments-japan-midnight-netstars-1203"
-      ]
-    },
-    {
-      "keyword": "apple-uk-contactless-fees",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "payments-apple-uk-contactless-1203"
-      ]
-    },
-    {
-      "keyword": "oobit-payment-links",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "payments-oobit-payment-links-1203"
-      ]
-    },
-    {
-      "keyword": "ecb-tips-india-upi",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "remittance-ecb-tips-india-upi-1203"
-      ]
-    },
-    {
-      "keyword": "cregis-boundlesspay-nigeria",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "remittance-cregis-boundlesspay-1203"
-      ]
-    },
-    {
-      "keyword": "luno-circle-africa-usdc",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "digital-banking-luno-circle-africa-1203"
-      ]
-    },
-    {
-      "keyword": "malaysia-bnm-ringgit-stablecoin",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "regulation-malaysia-bnm-ringgit-1203"
-      ]
-    },
-    {
-      "keyword": "visa-biocatch-acquisition",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "investment-visa-biocatch-1203"
-      ]
-    },
-    {
-      "keyword": "broadridge-proxymity-agm",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "investment-broadridge-proxymity-1203"
-      ]
-    },
-    {
-      "keyword": "dinaria-bvnk-latam",
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "articles": [
-        "investment-dinaria-bvnk-1203"
       ]
     },
     {
@@ -250,16 +133,17 @@
     },
     {
       "keyword": "fednow-crossborder-pilot",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "articles": [
         "payments-fednow-crossborder",
         "payments-fednow-crossborder-pilot",
         "payments-fednow-crossborder-pilot",
         "payments-fednow-crossborder",
         "payments-fednow-crossborder-1209",
-        "payments-fednow-crossborder-1210"
+        "payments-fednow-crossborder-1210",
+        "payments-fednow-crossborder-pilot"
       ]
     },
     {
@@ -273,15 +157,6 @@
       ]
     },
     {
-      "keyword": "stablecoin-infrastructure-battleground",
-      "count": 1,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "articles": [
-        "payments-stablecoin-infrastructure-battleground"
-      ]
-    },
-    {
       "keyword": "stripe-stablecoin-payout-expansion",
       "count": 1,
       "first_seen": "2026-12-10",
@@ -292,12 +167,13 @@
     },
     {
       "keyword": "payments-mastercard-banks-stablecoin",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "articles": [
         "payments-mastercard-banks-stablecoin",
-        "payments-mastercard-banks-stablecoin-1210"
+        "payments-mastercard-banks-stablecoin-1210",
+        "payments-mastercard-banks-stablecoin-1211"
       ]
     },
     {
@@ -307,6 +183,15 @@
       "last_seen": "2026-12-10",
       "articles": [
         "payments-metamask-stablecoin-payroll-1210"
+      ]
+    },
+    {
+      "keyword": "gcash-sui-stablecoin-remittance",
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "articles": [
+        "payments-gcash-sui-stablecoin"
       ]
     },
     {
@@ -342,6 +227,29 @@
       ]
     },
     {
+      "keyword": "payoneer-stablecoin-launch",
+      "count": 6,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-11",
+      "articles": [
+        "remittance-payoneer-stablecoin-launch",
+        "remittance-payoneer-stablecoin-launch",
+        "remittance-payoneer-stablecoin-launch",
+        "payments-payoneer-stablecoin-1209",
+        "payments-payoneer-stablecoin-1210",
+        "remittance-payoneer-stablecoin-launch"
+      ]
+    },
+    {
+      "keyword": "veon-fuze-stablecoin-crossborder",
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "articles": [
+        "remittance-veon-fuze-stablecoin"
+      ]
+    },
+    {
       "keyword": "mercado-pago-argentina-bank-license",
       "count": 2,
       "first_seen": "2026-12-05",
@@ -371,38 +279,50 @@
     },
     {
       "keyword": "revolut-france-banking-license",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "articles": [
         "digital-banking-revolut-france-license",
         "digital-banking-revolut-france-1209",
-        "digital-banking-revolut-france-1210"
+        "digital-banking-revolut-france-1210",
+        "digital-banking-revolut-france-license"
       ]
     },
     {
       "keyword": "monzo-vc-round-2026",
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "articles": [
         "digital-banking-monzo-vc-round",
         "digital-banking-monzo-vc-round-2026",
         "investment-monzo-vc-round",
         "digital-banking-monzo-vc-round-1209",
-        "digital-banking-monzo-vc-round-1210"
+        "digital-banking-monzo-vc-round-1210",
+        "digital-banking-monzo-vc-round-2026"
       ]
     },
     {
       "keyword": "korea-internet-banks-foreign-competition",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "articles": [
         "digital-banking-korea-internet-banks-foreign-competition",
         "digital-banking-korea-internet-banks-foreign",
         "digital-banking-kbank-foreign-residents-1209",
-        "digital-banking-kbank-foreign-residents-1210"
+        "digital-banking-kbank-foreign-residents-1210",
+        "digital-banking-kbank-foreign-residents-1211"
+      ]
+    },
+    {
+      "keyword": "seoul-finserv-platform-mou-2026",
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "articles": [
+        "digital-banking-seoul-finserv-mou-1211"
       ]
     },
     {
@@ -436,16 +356,17 @@
     },
     {
       "keyword": "eu-psd3-psr-vote",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "articles": [
         "regulation-eu-psd3-psr-plenary",
         "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-econ-1209",
-        "regulation-eu-psd3-econ-1210"
+        "regulation-eu-psd3-econ-1210",
+        "regulation-eu-psd3-psr-vote-1211"
       ]
     },
     {
@@ -468,19 +389,6 @@
       ]
     },
     {
-      "keyword": "payoneer-stablecoin-launch",
-      "count": 5,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-10",
-      "articles": [
-        "remittance-payoneer-stablecoin-launch",
-        "remittance-payoneer-stablecoin-launch",
-        "remittance-payoneer-stablecoin-launch",
-        "payments-payoneer-stablecoin-1209",
-        "payments-payoneer-stablecoin-1210"
-      ]
-    },
-    {
       "keyword": "ecb-digital-euro-sepa-rtp",
       "count": 1,
       "first_seen": "2026-12-06",
@@ -497,6 +405,15 @@
       "articles": [
         "investment-fintech-weekly-deals-1206",
         "investment-fintech-weekly-deals-1206"
+      ]
+    },
+    {
+      "keyword": "stablecoin-infrastructure-battleground",
+      "count": 1,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "articles": [
+        "payments-stablecoin-infrastructure-battleground"
       ]
     },
     {
@@ -583,6 +500,24 @@
       "last_seen": "2026-12-09",
       "articles": [
         "investment-uphold-dlt-finance-1209"
+      ]
+    },
+    {
+      "keyword": "korean-fintech-hacking-incident",
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "articles": [
+        "regulation-korean-fintech-hacking-1211"
+      ]
+    },
+    {
+      "keyword": "fibe-india-ipo-2026",
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "articles": [
+        "investment-fibe-india-ipo-1211"
       ]
     }
   ]
