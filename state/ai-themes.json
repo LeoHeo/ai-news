@@ -1,16 +1,134 @@
 {
   "topic": "ai",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "version": 1,
   "window_days": 7,
   "themes": {
-    "google-gemini-agent-multimodel": {
+    "gemini-transcribe-stt": {
       "count": 1,
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "status": "normal",
       "example_titles": [
-        "Google의 Gemini 에이전트, OpenAI·Anthropic 모델 지원 발표"
+        "Google, Gemini API·AI Studio에 고정밀 음성인식 모델 'Gemini Transcribe 1' 출시"
+      ]
+    },
+    "meta-muse-ember-small": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "Meta AI, 에이전트 하위 작업 특화 소형 모델 'Muse Ember 1.1' 출시 — 비용 30% 절감"
+      ]
+    },
+    "google-gemini-agent-business": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "Sundar Pichai, Gemini 비즈니스 에이전트 전 세계 출시 선언"
+      ]
+    },
+    "gemini-notebook-reasoning-hallucination": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "Gemini Notebook, Gemini 4 추론 모델 탑재 — Google 발표 기준 환각 오류 93% 감소"
+      ]
+    },
+    "meta-muse-korea": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "Meta, 개인 AI 에이전트 '뮤즈(Muse)' 한국 출시"
+      ]
+    },
+    "naver-ai-integrated-agent": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "네이버, 이달 중 통합 AI 에이전트 출시 — 검색·쇼핑·결제 한 번에 처리"
+      ]
+    },
+    "deepmind-alphafold-kinome": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "DeepMind, AlphaFold Kinome 공개 — 단백질 키나제 사이트 예측, 6종 1억 5천만 건 무료 제공"
+      ]
+    },
+    "benchlm-claude-gemini-gpt-rankings": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "BenchLM 12월 순위: Claude Fable 5.2·Gemini 4 Neon 공동 1위, GPT-6.2 Astra 3위"
+      ]
+    },
+    "google-engineer-jeff-klinger-resignation": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "Google 엔지니어 Jeff Klinger, '무모한 AI 개발 속도' 항의 사직"
+      ]
+    },
+    "exa-ai-search-500m-funding": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "AI 검색 스타트업 Exa, 7개월 만에 기업가치 3배 — $5억 시리즈D 유치로 $70억 달성"
+      ]
+    },
+    "nscale-anthropic-datacenter-pause": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "Nscale, Anthropic 데이터센터 공사 중단 — 엔비디아 긴축으로 웨스트버지니아 프로젝트 Q1 2027 연기"
+      ]
+    },
+    "conduct-ai-coding-enterprise": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "Palantir 창업진 출신 Conduct, AI 코딩 도구의 맹점 공략 솔루션으로 $1억 유치"
+      ]
+    },
+    "korea-suneung-ai-cheat-ban": {
+      "count": 1,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "AI 커닝 적발 시 수능 10년 응시 제한 법안 국회 본회의 통과"
+      ]
+    },
+    "google-gemini-agent-multimodel": {
+      "count": 2,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
+      "status": "normal",
+      "example_titles": [
+        "Google의 Gemini 에이전트, OpenAI·Anthropic 모델 지원 발표",
+        "Sundar Pichai, Gemini 비즈니스 에이전트 전 세계 출시 선언"
       ]
     },
     "github-copilot-fusion-models": {
@@ -555,51 +673,6 @@
       "example_titles": [
         "Nvidia, 'Space-1' Vera Rubin 우주 AI 모듈 발표 — SpaceX 위성 탑재 예정",
         "Nvidia, SpaceX와 협력해 궤도 AI 데이터센터 Vera Rubin NVL72 기반 'Kyber Galaxy' 2027년 발사 계획"
-      ]
-    },
-    "anthropic-sec-rsi-filing": {
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "normal",
-      "example_titles": [
-        "Anthropic, SEC 공시 'RSI 임계값' 도달 임박 — 차기 모델 출시 전 14일 의무 대기 도입"
-      ]
-    },
-    "openai-codex-desktop-update": {
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "normal",
-      "example_titles": [
-        "OpenAI Codex, 브라우저·데스크톱 앱 제어 기능 대폭 업데이트"
-      ]
-    },
-    "apple-siri-limit-cut": {
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "normal",
-      "example_titles": [
-        "Apple, iOS 27.3 베타 Siri AI 일일 한도 320건→20건 대폭 축소"
-      ]
-    },
-    "canada-federal-ai-attack": {
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "normal",
-      "example_titles": [
-        "캐나다 연방 네트워크, AI 활용 사이버 공격 탐지 — 미인가 접근 시도"
-      ]
-    },
-    "apple-openai-trade-secret": {
-      "count": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "normal",
-      "example_titles": [
-        "Apple, OpenAI 대상 영업비밀 혐의 소송 캘리포니아 법원서 확대"
       ]
     }
   }
