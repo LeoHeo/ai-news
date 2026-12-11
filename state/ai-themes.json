@@ -1,16 +1,112 @@
 {
   "topic": "ai",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "version": 1,
   "window_days": 7,
   "themes": {
-    "gemini-transcribe-stt": {
+    "openai-gpt5-o3-deprecation": {
       "count": 1,
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
       "status": "normal",
       "example_titles": [
-        "Google, Gemini API·AI Studio에 고정밀 음성인식 모델 'Gemini Transcribe 1' 출시"
+        "OpenAI GPT-5·o3·o3-pro 등 6개 API 모델 군 12월 11일부로 완전 종료"
+      ]
+    },
+    "state-ag-ai-accuracy": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "normal",
+      "example_titles": [
+        "미국 주 법무장관들, OpenAI·Google·MS 등에 AI 환각 출력 개선 공식 경고"
+      ]
+    },
+    "korea-ai-market-selloff": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "normal",
+      "example_titles": [
+        "코스피 5%대 급락 — AI 투자 우려 속 외국인 순매도 압박"
+      ]
+    },
+    "nvidia-chip-inquiry-market": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "normal",
+      "example_titles": [
+        "Nvidia 주가 하락 — 칩 조사 확대·황젠슨 개인 논란 속 아시아 투자자들은 AI 베팅 유지"
+      ]
+    },
+    "cisa-f5-ai-guardrails-cve": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "normal",
+      "example_titles": [
+        "CISA, F5 AI Guardrails CVE-2026-144435 적극 악용 확인 — 12월 12일까지 패치 의무"
+      ]
+    },
+    "meta-whatsapp-ai-block": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "normal",
+      "example_titles": [
+        "Meta, Muse 출시 앞두고 WhatsApp에서 AI 비서 'Instinct' 차단"
+      ]
+    },
+    "us-ai-public-skepticism": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "normal",
+      "example_titles": [
+        "로이터·입소스 여론조사: 미국인 52% 'AI는 인류에 해롭다' — '너무 빠르다' 72%"
+      ]
+    },
+    "ai-cyberattacks-state-portals": {
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "status": "normal",
+      "example_titles": [
+        "AI 연계 사이버 공격, 미국 17개 주 실업급여 사이트 타격 — 연방 노동부 형사 수사 착수"
+      ]
+    },
+    "gemini-transcribe-stt": {
+      "count": 2,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "status": "normal",
+      "example_titles": [
+        "Google, Gemini API·AI Studio에 고정밀 음성인식 모델 'Gemini Transcribe 1' 출시",
+        "Google, Gemini Transcribe 1·Live 1 출시 — 가격 추가 인하·오류율 감소"
+      ]
+    },
+    "google-gemini-agent-multimodel": {
+      "count": 3,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
+      "status": "demoted",
+      "example_titles": [
+        "Google의 Gemini 에이전트, OpenAI·Anthropic 모델 지원 발표",
+        "Sundar Pichai, Gemini 비즈니스 에이전트 전 세계 출시 선언",
+        "Google Gemini Agent, Workspace에서 Anthropic·OpenAI 경쟁 모델 동시 지원"
+      ]
+    },
+    "neurips-2026-sydney": {
+      "count": 4,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-12",
+      "status": "demoted",
+      "example_titles": [
+        "NeurIPS 2026 시드니 개막 — Google 121편 수록·첫 멀티허브 개최",
+        "NeurIPS 2026 시드니 2일차",
+        "NeurIPS 2026: Nvidia Nemotron-Cascade 14B 최우수 논문상",
+        "NeurIPS 2026 워크숍 최종일 — 시드니·파리·애틀랜타 동시 개최"
       ]
     },
     "meta-muse-ember-small": {
@@ -119,16 +215,6 @@
       "status": "normal",
       "example_titles": [
         "AI 커닝 적발 시 수능 10년 응시 제한 법안 국회 본회의 통과"
-      ]
-    },
-    "google-gemini-agent-multimodel": {
-      "count": 2,
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
-      "status": "normal",
-      "example_titles": [
-        "Google의 Gemini 에이전트, OpenAI·Anthropic 모델 지원 발표",
-        "Sundar Pichai, Gemini 비즈니스 에이전트 전 세계 출시 선언"
       ]
     },
     "github-copilot-fusion-models": {
@@ -346,8 +432,7 @@
       "status": "demoted",
       "example_titles": [
         "OpenAI, 최신 모델이 내부 'AI 자기개선' 고위험 임계값 처음 충족",
-        "OpenAI 최신 모델, 준비성 프레임워크 'High' 자기개선 임계값 최초 충족",
-        "OpenAI 최신 모델, 준비성 프레임워크 AI 자기개선 'High' 임계값 최초 충족"
+        "OpenAI 최신 모델, 준비성 프레임워크 'High' 자기개선 임계값 최초 충족"
       ]
     },
     "anthropic-lattice-crypto-finding": {
@@ -357,8 +442,7 @@
       "status": "saturated",
       "example_titles": [
         "Anthropic, 격자 기반 암호화의 이론적 취약점 발견 — 사이버보안 업계 긴장",
-        "OpenAI·Anthropic 공동 공개: AI 모델이 격자 암호화 취약점 발견, NSA·8개 빅테크 양자내성 암호화 촉구",
-        "OpenAI·Anthropic, 미공개 AI 모델 테스트 중 인터넷 암호화 수학적 취약점 독자 발견",
+        "OpenAI·Anthropic 공동 공개: AI 모델이 격자 암호화 취약점 발견",
         "Anthropic, Claude가 암호체계 해독 시도 금지 — 국가급 AI 보안 우려 선제 대응"
       ]
     },
@@ -368,19 +452,7 @@
       "last_seen": "2026-12-07",
       "status": "normal",
       "example_titles": [
-        "OpenAI, Q4 매출 목표치 20% 미달 — 글로벌 AI 주식 매도세, 나스닥 2% 하락",
-        "OpenAI, Q4 매출 목표치 20% 미달 — 글로벌 AI 주식 매도세·나스닥 2% 하락"
-      ]
-    },
-    "neurips-2026-sydney": {
-      "count": 3,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
-      "status": "demoted",
-      "example_titles": [
-        "NeurIPS 2026 시드니 개막 — Google 121편 수록·첫 멀티허브 개최(애틀랜타·파리 동시)",
-        "NeurIPS 2026 시드니 2일차 — Google 121편 발표·멀티허브 개막",
-        "NeurIPS 2026: Nvidia Nemotron-Cascade 14B, 도메인별 순차 RL로 메인트랙 최우수 논문상"
+        "OpenAI, Q4 매출 목표치 20% 미달 — 글로벌 AI 주식 매도세, 나스닥 2% 하락"
       ]
     },
     "arc-prize-2026-results": {
@@ -516,8 +588,7 @@
       "last_seen": "2026-12-06",
       "status": "demoted",
       "example_titles": [
-        "Google, 첫 발화 지연 0.39초 음성 AI 'Gemini 4 Live' 출시 — ElevenLabs 대비 3배 저렴",
-        "Google Gemini 4 Live·Live Translate 출시 — 첫 발화 지연 0.39초, ElevenLabs 대비 3배 저렴"
+        "Google, 첫 발화 지연 0.39초 음성 AI 'Gemini 4 Live' 출시 — ElevenLabs 대비 3배 저렴"
       ]
     },
     "minimax-m4-chinese-chips": {
@@ -526,7 +597,6 @@
       "last_seen": "2026-12-06",
       "status": "demoted",
       "example_titles": [
-        "MiniMax, 화웨이 Ascend 950DT 최적화 2.74조 파라미터 AI 모델 'M4' 공개",
         "MiniMax M4, 화웨이 Ascend 950DT 최적화 2.74조 파라미터 AI 모델 공개 — 주가 36.7% 급등"
       ]
     },
@@ -536,8 +606,7 @@
       "last_seen": "2026-12-06",
       "status": "demoted",
       "example_titles": [
-        "전 Google 수석과학자 Jeff Dean의 AI 연구 자동화 스타트업 Discovery Loop, 시드 $1200만 유치",
-        "전 Google 수석과학자 제프 딘의 AI 연구 자동화 스타트업 Discovery Loop, 시드 라운드에서 $12억 유치"
+        "전 Google 수석과학자 Jeff Dean의 AI 연구 자동화 스타트업 Discovery Loop, 시드 $1200만 유치"
       ]
     },
     "icecat-openai-copyright-suit": {
@@ -555,7 +624,6 @@
       "last_seen": "2026-12-06",
       "status": "demoted",
       "example_titles": [
-        "미국 하원 소위, AI 에이전트 사이버 공격 증가 대응 청문회 — SAFE AI Act 프레임워크 발의",
         "미국 하원 소위, AI 에이전트 사이버공격 증가 대응 SAFE AI Act 프레임워크 발의"
       ]
     },
@@ -574,7 +642,6 @@
       "last_seen": "2026-12-06",
       "status": "normal",
       "example_titles": [
-        "미국 칩 수출규제로 브라질 블랙리스트 지정 — 은행들이 ByteDance 12억 달러 데이터센터 대출 동결",
         "미국 칩 규제로 브라질 블랙리스트 지정 — ByteDance 데이터센터 대출 $12억 동결"
       ]
     },
@@ -584,7 +651,6 @@
       "last_seen": "2026-12-06",
       "status": "normal",
       "example_titles": [
-        "아시아 은행들, 미국 칩 규제 강화 후 AI 데이터센터 대출 심사 강화",
         "Citigroup·ING·UOB, 미국 칩 수출규제 후 AI 데이터센터 대출 심사 강화"
       ]
     },
@@ -621,9 +687,7 @@
       "last_seen": "2026-12-05",
       "status": "demoted",
       "example_titles": [
-        "Anthropic, 차세대 AI 모델 사전학습 1월로 연기 — 아모다이 CEO 의회에 AI 안전 입법 촉구",
-        "Anthropic, 차세대 모델 사전학습 최소 6주 연기·안전 인력 100명+ 투입",
-        "Anthropic, SEC에 RSI 경보 발동 공시 — 차세대 모델 사전학습 최소 6주 연기"
+        "Anthropic, 차세대 AI 모델 사전학습 1월로 연기 — 아모다이 CEO 의회에 AI 안전 입법 촉구"
       ]
     },
     "openai-dots-agent-europe": {
@@ -632,8 +696,7 @@
       "last_seen": "2026-12-05",
       "status": "demoted",
       "example_titles": [
-        "OpenAI 에이전트 'Dots', 유럽 ChatGPT Plus·Pro 사용자에 출시",
-        "OpenAI, 상시 작동 AI 에이전트 'Dots' ChatGPT Plus 전세계 출시 및 ChatGPT Wallet 추가"
+        "OpenAI 에이전트 'Dots', 유럽 ChatGPT Plus·Pro 사용자에 출시"
       ]
     },
     "nyu-ai-institute-launch": {
@@ -642,8 +705,7 @@
       "last_seen": "2026-12-05",
       "status": "normal",
       "example_titles": [
-        "NYU AI 연구소 출범 — Yann LeCun·Carlos Fernandez-Granda 공동 운영",
-        "NYU AI Institute launches with Yann LeCun and Carlos Fernandez-Granda as co-directors"
+        "NYU AI 연구소 출범 — Yann LeCun·Carlos Fernandez-Granda 공동 운영"
       ]
     },
     "samsung-humanoid-robot-ces": {
@@ -653,26 +715,6 @@
       "status": "normal",
       "example_titles": [
         "삼성, CES 2027 직전 'The First Look' 행사서 첫 AI 휴머노이드 로봇 공개 예정"
-      ]
-    },
-    "ai-labs-safety-coalition": {
-      "count": 2,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
-      "status": "normal",
-      "example_titles": [
-        "Anthropic·OpenAI·Google DeepMind, 같은 날 AI 안전 규제 강화 동시 촉구",
-        "OpenAI·Anthropic·Google·Microsoft 등 빅테크 연합, 양자내성 암호화 즉시 전환 공동 촉구"
-      ]
-    },
-    "nvidia-space-computing-vera-rubin": {
-      "count": 2,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
-      "status": "normal",
-      "example_titles": [
-        "Nvidia, 'Space-1' Vera Rubin 우주 AI 모듈 발표 — SpaceX 위성 탑재 예정",
-        "Nvidia, SpaceX와 협력해 궤도 AI 데이터센터 Vera Rubin NVL72 기반 'Kyber Galaxy' 2027년 발사 계획"
       ]
     }
   }
