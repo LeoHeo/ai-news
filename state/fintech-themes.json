@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "window_days": 7,
   "themes": [
     {
@@ -20,36 +20,23 @@
     },
     {
       "keyword": "stablecoin-volume-2026",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
         "payments-stablecoin-482b-1128",
         "regulation-stablecoin-volume-q3-1129",
         "payments-stablecoin-volume-1130",
         "payments-stablecoin-volume-2026",
-        "payments-stablecoin-482b-1212"
-      ]
-    },
-    {
-      "keyword": "esma-mica-stablecoin-deadline",
-      "count": 6,
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "regulation-esma-mica-deadline-1128",
-        "regulation-esma-mica-deadline-1129",
-        "regulation-esma-mica-deadline-1130",
-        "regulation-esma-mica-stablecoin-deadline",
-        "regulation-esma-mica-stablecoin-deadline-1202",
-        "regulation-esma-mica-stablecoin-deadline"
+        "payments-stablecoin-482b-1212",
+        "payments-stablecoin-500b-milestone"
       ]
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 10,
+      "count": 11,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
@@ -60,7 +47,8 @@
         "regulation-genius-act-occ-final-1209",
         "regulation-genius-act-occ-final-1210",
         "regulation-fdic-genius-act-final",
-        "regulation-fdic-genius-act-final-1212"
+        "regulation-fdic-genius-act-final-1212",
+        "regulation-genius-act-fdic-final"
       ]
     },
     {
@@ -108,9 +96,9 @@
     },
     {
       "keyword": "fednow-crossborder-pilot",
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "articles": [
         "payments-fednow-crossborder",
         "payments-fednow-crossborder-pilot",
@@ -118,7 +106,8 @@
         "payments-fednow-crossborder",
         "payments-fednow-crossborder-1209",
         "payments-fednow-crossborder-1210",
-        "payments-fednow-crossborder-pilot"
+        "payments-fednow-crossborder-pilot",
+        "payments-fednow-crossborder-15-countries"
       ]
     },
     {
@@ -203,9 +192,9 @@
     },
     {
       "keyword": "payoneer-stablecoin-launch",
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
         "remittance-payoneer-stablecoin-launch",
         "remittance-payoneer-stablecoin-launch",
@@ -213,17 +202,19 @@
         "payments-payoneer-stablecoin-1209",
         "payments-payoneer-stablecoin-1210",
         "remittance-payoneer-stablecoin-launch",
-        "remittance-payoneer-stablecoin-1212"
+        "remittance-payoneer-stablecoin-1212",
+        "remittance-payoneer-stablecoin-treasury"
       ]
     },
     {
       "keyword": "veon-fuze-stablecoin-crossborder",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
         "remittance-veon-fuze-stablecoin",
-        "remittance-veon-fuze-stablecoin-1212"
+        "remittance-veon-fuze-stablecoin-1212",
+        "remittance-veon-fuze-stablecoin-cis"
       ]
     },
     {
@@ -256,42 +247,45 @@
     },
     {
       "keyword": "revolut-france-banking-license",
-      "count": 4,
+      "count": 5,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "articles": [
         "digital-banking-revolut-france-license",
         "digital-banking-revolut-france-1209",
         "digital-banking-revolut-france-1210",
-        "digital-banking-revolut-france-license"
+        "digital-banking-revolut-france-license",
+        "digital-banking-revolut-france-acpr"
       ]
     },
     {
       "keyword": "monzo-vc-round-2026",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "articles": [
         "digital-banking-monzo-vc-round",
         "digital-banking-monzo-vc-round-2026",
         "investment-monzo-vc-round",
         "digital-banking-monzo-vc-round-1209",
         "digital-banking-monzo-vc-round-1210",
-        "digital-banking-monzo-vc-round-2026"
+        "digital-banking-monzo-vc-round-2026",
+        "digital-banking-monzo-500m-close"
       ]
     },
     {
       "keyword": "korea-internet-banks-foreign-competition",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
         "digital-banking-korea-internet-banks-foreign-competition",
         "digital-banking-korea-internet-banks-foreign",
         "digital-banking-kbank-foreign-residents-1209",
         "digital-banking-kbank-foreign-residents-1210",
         "digital-banking-kbank-foreign-residents-1211",
-        "digital-banking-kakaobank-foreigner-1212"
+        "digital-banking-kakaobank-foreigner-1212",
+        "digital-banking-kakaobank-foreigner"
       ]
     },
     {
@@ -324,19 +318,10 @@
       ]
     },
     {
-      "keyword": "circle-national-trust-charter",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "regulation-circle-national-trust"
-      ]
-    },
-    {
       "keyword": "eu-psd3-psr-vote",
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
         "regulation-eu-psd3-psr-plenary",
         "regulation-eu-psd3-psr-vote",
@@ -345,7 +330,8 @@
         "regulation-eu-psd3-econ-1209",
         "regulation-eu-psd3-econ-1210",
         "regulation-eu-psd3-psr-vote-1211",
-        "regulation-eu-psd3-psr-vote-1212"
+        "regulation-eu-psd3-psr-vote-1212",
+        "regulation-eu-psd3-psr-vote"
       ]
     },
     {
@@ -356,34 +342,6 @@
       "articles": [
         "investment-stitch-invenfin",
         "investment-stitch-invenfin-africa"
-      ]
-    },
-    {
-      "keyword": "chatgpt-wallet-card-network",
-      "count": 1,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "articles": [
-        "payments-chatgpt-wallet-amex"
-      ]
-    },
-    {
-      "keyword": "ecb-digital-euro-sepa-rtp",
-      "count": 1,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "articles": [
-        "regulation-ecb-digital-euro-sepa-rtp"
-      ]
-    },
-    {
-      "keyword": "fintech-weekly-deals-1206",
-      "count": 2,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-07",
-      "articles": [
-        "investment-fintech-weekly-deals-1206",
-        "investment-fintech-weekly-deals-1206"
       ]
     },
     {
@@ -492,29 +450,32 @@
     },
     {
       "keyword": "fibe-india-ipo-2026",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "articles": [
-        "investment-fibe-india-ipo-1211"
+        "investment-fibe-india-ipo-1211",
+        "investment-fibe-india-ipo"
       ]
     },
     {
       "keyword": "affirm-bank-fdic-charter",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
-        "lending-affirm-bank-fdic-charter-1212"
+        "lending-affirm-bank-fdic-charter-1212",
+        "lending-affirm-fdic-charter"
       ]
     },
     {
       "keyword": "lhv-mcp-ai-agent-payments",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
-        "payments-lhv-mcp-ai-agent-1212"
+        "payments-lhv-mcp-ai-agent-1212",
+        "payments-lhv-mcp-ai-agent"
       ]
     },
     {
@@ -555,11 +516,30 @@
     },
     {
       "keyword": "setpoint-hg-credit-infra",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "articles": [
-        "investment-setpoint-hg-credit-infra-1212"
+        "investment-setpoint-hg-credit-infra-1212",
+        "investment-setpoint-series-b"
+      ]
+    },
+    {
+      "keyword": "embedded-finance-us-regulation",
+      "count": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "articles": [
+        "regulation-embedded-finance-us"
+      ]
+    },
+    {
+      "keyword": "europe-fintech-growth-stage-2027",
+      "count": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "articles": [
+        "investment-europe-fintech-growth-stage"
       ]
     }
   ]
