@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "window_days": 7,
   "themes": [
     {
@@ -20,14 +20,15 @@
     },
     {
       "keyword": "stablecoin-volume-2026",
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-12",
       "articles": [
         "payments-stablecoin-482b-1128",
         "regulation-stablecoin-volume-q3-1129",
         "payments-stablecoin-volume-1130",
-        "payments-stablecoin-volume-2026"
+        "payments-stablecoin-volume-2026",
+        "payments-stablecoin-482b-1212"
       ]
     },
     {
@@ -46,9 +47,9 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
@@ -58,7 +59,8 @@
         "regulation-genius-act-jan2027",
         "regulation-genius-act-occ-final-1209",
         "regulation-genius-act-occ-final-1210",
-        "regulation-fdic-genius-act-final"
+        "regulation-fdic-genius-act-final",
+        "regulation-fdic-genius-act-final-1212"
       ]
     },
     {
@@ -80,33 +82,6 @@
         "investment-thunes-januar-1204",
         "investment-thunes-januar",
         "investment-thunes-januar-1210"
-      ]
-    },
-    {
-      "keyword": "lexinfintech-q3-2026",
-      "count": 1,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "articles": [
-        "investment-lexinfintech-q3-1204"
-      ]
-    },
-    {
-      "keyword": "occ-enforcement-core-banking-tech",
-      "count": 1,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "articles": [
-        "regulation-occ-enforcement-core-banking-1204"
-      ]
-    },
-    {
-      "keyword": "rain-dipocket-acquisition",
-      "count": 1,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
-      "articles": [
-        "investment-rain-dipocket-1204"
       ]
     },
     {
@@ -228,25 +203,27 @@
     },
     {
       "keyword": "payoneer-stablecoin-launch",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "articles": [
         "remittance-payoneer-stablecoin-launch",
         "remittance-payoneer-stablecoin-launch",
         "remittance-payoneer-stablecoin-launch",
         "payments-payoneer-stablecoin-1209",
         "payments-payoneer-stablecoin-1210",
-        "remittance-payoneer-stablecoin-launch"
+        "remittance-payoneer-stablecoin-launch",
+        "remittance-payoneer-stablecoin-1212"
       ]
     },
     {
       "keyword": "veon-fuze-stablecoin-crossborder",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "articles": [
-        "remittance-veon-fuze-stablecoin"
+        "remittance-veon-fuze-stablecoin",
+        "remittance-veon-fuze-stablecoin-1212"
       ]
     },
     {
@@ -305,15 +282,16 @@
     },
     {
       "keyword": "korea-internet-banks-foreign-competition",
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "articles": [
         "digital-banking-korea-internet-banks-foreign-competition",
         "digital-banking-korea-internet-banks-foreign",
         "digital-banking-kbank-foreign-residents-1209",
         "digital-banking-kbank-foreign-residents-1210",
-        "digital-banking-kbank-foreign-residents-1211"
+        "digital-banking-kbank-foreign-residents-1211",
+        "digital-banking-kakaobank-foreigner-1212"
       ]
     },
     {
@@ -356,9 +334,9 @@
     },
     {
       "keyword": "eu-psd3-psr-vote",
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "articles": [
         "regulation-eu-psd3-psr-plenary",
         "regulation-eu-psd3-psr-vote",
@@ -366,7 +344,8 @@
         "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-econ-1209",
         "regulation-eu-psd3-econ-1210",
-        "regulation-eu-psd3-psr-vote-1211"
+        "regulation-eu-psd3-psr-vote-1211",
+        "regulation-eu-psd3-psr-vote-1212"
       ]
     },
     {
@@ -518,6 +497,69 @@
       "last_seen": "2026-12-11",
       "articles": [
         "investment-fibe-india-ipo-1211"
+      ]
+    },
+    {
+      "keyword": "affirm-bank-fdic-charter",
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "articles": [
+        "lending-affirm-bank-fdic-charter-1212"
+      ]
+    },
+    {
+      "keyword": "lhv-mcp-ai-agent-payments",
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "articles": [
+        "payments-lhv-mcp-ai-agent-1212"
+      ]
+    },
+    {
+      "keyword": "regions-bank-atomic-switcher",
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "articles": [
+        "payments-regions-bank-atomic-switcher-1212"
+      ]
+    },
+    {
+      "keyword": "polygon-finuse-pago-payments",
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "articles": [
+        "payments-polygon-finuse-pago-1212"
+      ]
+    },
+    {
+      "keyword": "klarna-card-members-milestone",
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "articles": [
+        "digital-banking-klarna-card-members-1212"
+      ]
+    },
+    {
+      "keyword": "truelayer-claude-openbanking",
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "articles": [
+        "digital-banking-truelayer-claude-openbanking-1212"
+      ]
+    },
+    {
+      "keyword": "setpoint-hg-credit-infra",
+      "count": 1,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "articles": [
+        "investment-setpoint-hg-credit-infra-1212"
       ]
     }
   ]
