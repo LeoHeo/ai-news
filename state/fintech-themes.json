@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "window_days": 7,
   "themes": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 11,
+      "count": 12,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
@@ -48,6 +48,7 @@
         "regulation-genius-act-occ-final-1210",
         "regulation-fdic-genius-act-final",
         "regulation-fdic-genius-act-final-1212",
+        "regulation-genius-act-fdic-final",
         "regulation-genius-act-fdic-final"
       ]
     },
@@ -85,20 +86,10 @@
       ]
     },
     {
-      "keyword": "mastercard-krungthai-agentic-payments",
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "articles": [
-        "payments-krungthai-mastercard-agentic",
-        "payments-mastercard-krungthai-agentic-payments"
-      ]
-    },
-    {
       "keyword": "fednow-crossborder-pilot",
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
         "payments-fednow-crossborder",
         "payments-fednow-crossborder-pilot",
@@ -107,17 +98,8 @@
         "payments-fednow-crossborder-1209",
         "payments-fednow-crossborder-1210",
         "payments-fednow-crossborder-pilot",
-        "payments-fednow-crossborder-15-countries"
-      ]
-    },
-    {
-      "keyword": "noah-catena-ai-agent-payments",
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "articles": [
-        "payments-noah-catena-ai-agent",
-        "payments-noah-catena-ai-agent-payments"
+        "payments-fednow-crossborder-15-countries",
+        "payments-fednow-crossborder-15"
       ]
     },
     {
@@ -208,23 +190,23 @@
     },
     {
       "keyword": "veon-fuze-stablecoin-crossborder",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
         "remittance-veon-fuze-stablecoin",
         "remittance-veon-fuze-stablecoin-1212",
-        "remittance-veon-fuze-stablecoin-cis"
+        "remittance-veon-fuze-stablecoin-cis",
+        "remittance-veon-fuze-cis"
       ]
     },
     {
-      "keyword": "mercado-pago-argentina-bank-license",
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "keyword": "tossbank-student-remittance-2026",
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "articles": [
-        "digital-banking-mercado-pago-argentina-bank",
-        "digital-banking-mercado-pago-argentina-bank-1206"
+        "remittance-tossbank-student-promo"
       ]
     },
     {
@@ -247,15 +229,16 @@
     },
     {
       "keyword": "revolut-france-banking-license",
-      "count": 5,
+      "count": 6,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
         "digital-banking-revolut-france-license",
         "digital-banking-revolut-france-1209",
         "digital-banking-revolut-france-1210",
         "digital-banking-revolut-france-license",
-        "digital-banking-revolut-france-acpr"
+        "digital-banking-revolut-france-acpr",
+        "digital-banking-revolut-france-rollout"
       ]
     },
     {
@@ -274,10 +257,19 @@
       ]
     },
     {
+      "keyword": "monzo-dublin-eu-expansion",
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "articles": [
+        "digital-banking-monzo-dublin-eu"
+      ]
+    },
+    {
       "keyword": "korea-internet-banks-foreign-competition",
-      "count": 7,
+      "count": 8,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
         "digital-banking-korea-internet-banks-foreign-competition",
         "digital-banking-korea-internet-banks-foreign",
@@ -285,7 +277,18 @@
         "digital-banking-kbank-foreign-residents-1210",
         "digital-banking-kbank-foreign-residents-1211",
         "digital-banking-kakaobank-foreigner-1212",
-        "digital-banking-kakaobank-foreigner"
+        "digital-banking-kakaobank-foreigner",
+        "digital-banking-kbank-foreign-residents"
+      ]
+    },
+    {
+      "keyword": "klarna-card-members-milestone",
+      "count": 2,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
+      "articles": [
+        "digital-banking-klarna-card-members-1212",
+        "digital-banking-klarna-card-milestone"
       ]
     },
     {
@@ -295,16 +298,6 @@
       "last_seen": "2026-12-11",
       "articles": [
         "digital-banking-seoul-finserv-mou-1211"
-      ]
-    },
-    {
-      "keyword": "abn-amro-taktile-ai-lending",
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "articles": [
-        "lending-abn-amro-taktile-ai",
-        "lending-abn-amro-taktile-ai-lending"
       ]
     },
     {
@@ -318,10 +311,21 @@
       ]
     },
     {
+      "keyword": "affirm-bank-fdic-charter",
+      "count": 3,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
+      "articles": [
+        "lending-affirm-bank-fdic-charter-1212",
+        "lending-affirm-fdic-charter",
+        "lending-affirm-fdic-charter"
+      ]
+    },
+    {
       "keyword": "eu-psd3-psr-vote",
-      "count": 9,
+      "count": 10,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
         "regulation-eu-psd3-psr-plenary",
         "regulation-eu-psd3-psr-vote",
@@ -331,17 +335,8 @@
         "regulation-eu-psd3-econ-1210",
         "regulation-eu-psd3-psr-vote-1211",
         "regulation-eu-psd3-psr-vote-1212",
+        "regulation-eu-psd3-psr-vote",
         "regulation-eu-psd3-psr-vote"
-      ]
-    },
-    {
-      "keyword": "stitch-invenfin-africa",
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "articles": [
-        "investment-stitch-invenfin",
-        "investment-stitch-invenfin-africa"
       ]
     },
     {
@@ -382,12 +377,13 @@
     },
     {
       "keyword": "korea-efta-revision-dec2026",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "articles": [
         "regulation-korea-efta-revision",
-        "regulation-korea-efta-revision-1210"
+        "regulation-korea-efta-revision-1210",
+        "regulation-korea-efta-revision"
       ]
     },
     {
@@ -450,32 +446,24 @@
     },
     {
       "keyword": "fibe-india-ipo-2026",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
         "investment-fibe-india-ipo-1211",
+        "investment-fibe-india-ipo",
         "investment-fibe-india-ipo"
       ]
     },
     {
-      "keyword": "affirm-bank-fdic-charter",
-      "count": 2,
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
-      "articles": [
-        "lending-affirm-bank-fdic-charter-1212",
-        "lending-affirm-fdic-charter"
-      ]
-    },
-    {
       "keyword": "lhv-mcp-ai-agent-payments",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
         "payments-lhv-mcp-ai-agent-1212",
-        "payments-lhv-mcp-ai-agent"
+        "payments-lhv-mcp-ai-agent",
+        "payments-lhv-mcp-payments"
       ]
     },
     {
@@ -497,21 +485,13 @@
       ]
     },
     {
-      "keyword": "klarna-card-members-milestone",
-      "count": 1,
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
-      "articles": [
-        "digital-banking-klarna-card-members-1212"
-      ]
-    },
-    {
       "keyword": "truelayer-claude-openbanking",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
       "articles": [
-        "digital-banking-truelayer-claude-openbanking-1212"
+        "digital-banking-truelayer-claude-openbanking-1212",
+        "regulation-truelayer-claude-openbanking"
       ]
     },
     {
@@ -526,20 +506,49 @@
     },
     {
       "keyword": "embedded-finance-us-regulation",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
+        "regulation-embedded-finance-us",
         "regulation-embedded-finance-us"
       ]
     },
     {
       "keyword": "europe-fintech-growth-stage-2027",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "articles": [
-        "investment-europe-fintech-growth-stage"
+        "investment-europe-fintech-growth-stage",
+        "investment-europe-fintech-growth"
+      ]
+    },
+    {
+      "keyword": "kremlin-tether-laundering",
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "articles": [
+        "regulation-kremlin-tether-laundering"
+      ]
+    },
+    {
+      "keyword": "banking-circle-stablecoin-settle",
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "articles": [
+        "payments-banking-circle-stablecoin"
+      ]
+    },
+    {
+      "keyword": "navi-india-ipo-filing",
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "articles": [
+        "investment-navi-india-ipo"
       ]
     }
   ]
