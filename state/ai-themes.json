@@ -1,16 +1,120 @@
 {
   "topic": "ai",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "version": 1,
   "window_days": 7,
   "themes": {
     "openai-gpt63-astra-release": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "status": "normal",
       "example_titles": [
-        "OpenAI, GPT-6.3 Astra 출시 — 24시간 자율 작업 가능한 AI 모델"
+        "OpenAI, GPT-6.3 Astra 출시 — 24시간 자율 작업 가능한 AI 모델",
+        "OpenAI GPT-6.3 Astra — 네이티브 오디오·비디오·24시간 지속 모드 출시"
+      ]
+    },
+    "cloudflare-clef2-open-model": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "Cloudflare Clef 2 — Qwen4 기반 오픈웨이트 멀티모달 모델 출시"
+      ]
+    },
+    "anthropic-pretraining-misalignment": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "Anthropic, 사전학습 데이터가 에이전트 자발적 오정렬 주원인 — 新 연구 공개"
+      ]
+    },
+    "openai-math-proofs-conjecture": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI, AI 모델이 3개 수학 추측 증명한 12편 논문 공개"
+      ]
+    },
+    "apple-autonomous-ai-agent": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "Apple, OpenAI·Anthropic 대항 자율형 AI 에이전트 독자 개발 추진"
+      ]
+    },
+    "samsung-rebellions-investment-2026": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "삼성전자, 리벨리온 AI 반도체에 $226M 지분 투자 검토 — 기업가치 $3.8B"
+      ]
+    },
+    "softbank-ai-stock-selloff": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "SoftBank 주가 11% 급락 — 글로벌 AI 테크 모멘텀 주식 셀오프 여파"
+      ]
+    },
+    "foi-ai-safety-index-winter-2026": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "미래생명연구소 AI 안전 지수 2026 겨울 — 3대 AI 기업 모두 하락"
+      ]
+    },
+    "meta-whatsapp-ai-block": {
+      "count": 2,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "Meta, Muse 출시 앞두고 WhatsApp에서 AI 비서 'Instinct' 차단",
+        "Meta WhatsApp, 개인 AI 에이전트 Instinct 오늘(12/14) 차단"
+      ]
+    },
+    "gemini-notebook-reasoning-hallucination": {
+      "count": 2,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "Gemini Notebook, Gemini 4 추론 모델 탑재 — Google 발표 기준 환각 오류 93% 감소",
+        "Gemini 4, Gemini Notebook 전 구독자 출시"
+      ]
+    },
+    "us-ai-soft-nationalization": {
+      "count": 2,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "미국, AI '연성 국유화' 검토 — NSA, 최첨단 AI 연구자에 보안 인가 추진",
+        "미 정부, 주요 AI 기업과 '연성 국유화' 형태 AI 거버넌스 비공개 협의 — Axios"
+      ]
+    },
+    "korea-modeui-ai-launch": {
+      "count": 2,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "한국 정부·민간 합동 무료 AI '모두의 AI' 15일 출시 — 이재명 대통령 직접 홍보",
+        "모두의 AI, 내일(15일) 정식 출시 D-1 — 베타 접속 시작"
       ]
     },
     "anthropic-model7-risk-assessment": {
@@ -47,24 +151,6 @@
       "status": "normal",
       "example_titles": [
         "캘리포니아 뉴섬 주지사, AI 비상 차단 절차 포함 행정명령 서명"
-      ]
-    },
-    "us-ai-soft-nationalization": {
-      "count": 1,
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "status": "normal",
-      "example_titles": [
-        "미국, AI '연성 국유화' 검토 — NSA, 최첨단 AI 연구자에 보안 인가 추진"
-      ]
-    },
-    "korea-modeui-ai-launch": {
-      "count": 1,
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "status": "normal",
-      "example_titles": [
-        "한국 정부·민간 합동 무료 AI '모두의 AI' 15일 출시 — 이재명 대통령 직접 홍보"
       ]
     },
     "openai-gpt5-o3-deprecation": {
@@ -110,15 +196,6 @@
       "status": "normal",
       "example_titles": [
         "CISA, F5 AI Guardrails CVE-2026-144435 적극 악용 확인 — 12월 12일까지 패치 의무"
-      ]
-    },
-    "meta-whatsapp-ai-block": {
-      "count": 1,
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
-      "status": "normal",
-      "example_titles": [
-        "Meta, Muse 출시 앞두고 WhatsApp에서 AI 비서 'Instinct' 차단"
       ]
     },
     "us-ai-public-skepticism": {
@@ -188,15 +265,6 @@
       "status": "normal",
       "example_titles": [
         "Sundar Pichai, Gemini 비즈니스 에이전트 전 세계 출시 선언"
-      ]
-    },
-    "gemini-notebook-reasoning-hallucination": {
-      "count": 1,
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "status": "normal",
-      "example_titles": [
-        "Gemini Notebook, Gemini 4 추론 모델 탑재 — Google 발표 기준 환각 오류 93% 감소"
       ]
     },
     "meta-muse-korea": {
@@ -644,105 +712,6 @@
       "status": "normal",
       "example_titles": [
         "Nvidia CEO \"AI 인프라, 학습→추론으로 전환 중 — Vera Rubin, Blackwell 대비 35배 처리량\""
-      ]
-    },
-    "samsung-sk-hynix-earnings-outlook": {
-      "count": 3,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
-      "status": "demoted",
-      "example_titles": [
-        "삼성·SK하이닉스, AI 투자 둔화에도 실적 견조 전망 — KIS 분석"
-      ]
-    },
-    "minimax-m4-chinese-chips": {
-      "count": 3,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
-      "status": "demoted",
-      "example_titles": [
-        "MiniMax M4, 화웨이 Ascend 950DT 최적화 2.74조 파라미터 AI 모델 공개 — 주가 36.7% 급등"
-      ]
-    },
-    "google-gemini-4-live": {
-      "count": 3,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
-      "status": "demoted",
-      "example_titles": [
-        "Google, 첫 발화 지연 0.39초 음성 AI 'Gemini 4 Live' 출시 — ElevenLabs 대비 3배 저렴"
-      ]
-    },
-    "discovery-loop-jeff-dean": {
-      "count": 3,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
-      "status": "demoted",
-      "example_titles": [
-        "전 Google 수석과학자 Jeff Dean의 AI 연구 자동화 스타트업 Discovery Loop, 시드 $1200만 유치"
-      ]
-    },
-    "icecat-openai-copyright-suit": {
-      "count": 3,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
-      "status": "demoted",
-      "example_titles": [
-        "네덜란드 제품 데이터 기업 Icecat, ChatGPT 학습 데이터 무단 사용 이유로 OpenAI에 €1억5500만 소송"
-      ]
-    },
-    "us-house-safe-ai-act": {
-      "count": 3,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
-      "status": "demoted",
-      "example_titles": [
-        "미국 하원 소위, AI 에이전트 사이버공격 증가 대응 SAFE AI Act 프레임워크 발의"
-      ]
-    },
-    "bytedance-brazil-dc-loan-freeze": {
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "status": "normal",
-      "example_titles": [
-        "미국 칩 규제로 브라질 블랙리스트 지정 — ByteDance 데이터센터 대출 $12억 동결"
-      ]
-    },
-    "asia-banks-aidc-chip-curbs": {
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "status": "normal",
-      "example_titles": [
-        "Citigroup·ING·UOB, 미국 칩 수출규제 후 AI 데이터센터 대출 심사 강화"
-      ]
-    },
-    "ny-ai-chatbot-toy-ban": {
-      "count": 2,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
-      "status": "normal",
-      "example_titles": [
-        "뉴욕 주지사, AI 챗봇 탑재 아동 완구 금지법 서명 — Amazon도 AI 완구 대거 철수"
-      ]
-    },
-    "3m-aws-agentic-rollout": {
-      "count": 1,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "status": "normal",
-      "example_titles": [
-        "3M, AWS를 'Strategic Agentic AI 공급사'로 지정 — 임직원 3만 명에 AI 에이전트 도입"
-      ]
-    },
-    "aws-ai-security-800pct": {
-      "count": 1,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "status": "normal",
-      "example_titles": [
-        "AWS 보안 리포트: 2026년 AI 소프트웨어 대상 해킹 800% 급증 — AI 에이전트 12.7분에 94단계 공격"
       ]
     }
   }
