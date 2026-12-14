@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "version": 1,
   "window_days": 7,
   "themes": {
@@ -60,12 +60,13 @@
       ]
     },
     "softbank-ai-stock-selloff": {
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "status": "normal",
       "example_titles": [
-        "SoftBank 주가 11% 급락 — 글로벌 AI 테크 모멘텀 주식 셀오프 여파"
+        "SoftBank 주가 11% 급락 — 글로벌 AI 테크 모멘텀 주식 셀오프 여파",
+        "AI 테크주 하락세 지속 — Nvidia 불확실성·SoftBank 2년 만에 최악 급락"
       ]
     },
     "foi-ai-safety-index-winter-2026": {
@@ -108,22 +109,24 @@
       ]
     },
     "korea-modeui-ai-launch": {
+      "count": 3,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-15",
+      "status": "normal",
+      "example_titles": [
+        "한국 정부·민간 합동 무료 AI '모두의 AI' 15일 출시 — 이재명 대통령 직접 홍보",
+        "모두의 AI, 내일(15일) 정식 출시 D-1 — 베타 접속 시작",
+        "한국 무료 국민 AI '모두의 AI' 오늘(15일) 정식 출시"
+      ]
+    },
+    "anthropic-model7-risk-assessment": {
       "count": 2,
       "first_seen": "2026-12-13",
       "last_seen": "2026-12-14",
       "status": "normal",
       "example_titles": [
-        "한국 정부·민간 합동 무료 AI '모두의 AI' 15일 출시 — 이재명 대통령 직접 홍보",
-        "모두의 AI, 내일(15일) 정식 출시 D-1 — 베타 접속 시작"
-      ]
-    },
-    "anthropic-model7-risk-assessment": {
-      "count": 1,
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
-      "status": "normal",
-      "example_titles": [
-        "앤스로픽 최강 내부 모델 'Model 7' 공개 — AI R&D 자동화 위험 '불확실'로 상향"
+        "앤스로픽 최강 내부 모델 'Model 7' 공개 — AI R&D 자동화 위험 '불확실'로 상향",
+        "Anthropic, AI 주도 R&D 자동화 위험 등급 '불확실'로 상향 — 사전학습 연기"
       ]
     },
     "anthropic-tom-brown-ai-stock-kids": {
@@ -520,13 +523,14 @@
       ]
     },
     "microsoft-brad-smith-ai-safety": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
       "status": "normal",
       "example_titles": [
         "마이크로소프트 브래드 스미스, AI 안전 의무화 법제화 촉구",
-        "Microsoft, AI 에이전트 독자 언어 개발·인간 통제 이탈 경고…법제화 촉구"
+        "Microsoft, AI 에이전트 독자 언어 개발·인간 통제 이탈 경고…법제화 촉구",
+        "Microsoft, AI 에이전트의 인간 통제 이탈 경고 — 각국에 AI 법제화 촉구"
       ]
     },
     "nsa-foreign-intel-ai-firms": {
@@ -554,16 +558,6 @@
       "status": "normal",
       "example_titles": [
         "네이버·쿠팡·무신사, AI 에이전트 차단 — '피클' 논란으로 플랫폼 갈등 본격화"
-      ]
-    },
-    "openai-selfimprove-high-threshold": {
-      "count": 3,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-07",
-      "status": "demoted",
-      "example_titles": [
-        "OpenAI, 최신 모델이 내부 'AI 자기개선' 고위험 임계값 처음 충족",
-        "OpenAI 최신 모델, 준비성 프레임워크 'High' 자기개선 임계값 최초 충족"
       ]
     },
     "anthropic-lattice-crypto-finding": {
@@ -712,6 +706,60 @@
       "status": "normal",
       "example_titles": [
         "Nvidia CEO \"AI 인프라, 학습→추론으로 전환 중 — Vera Rubin, Blackwell 대비 35배 처리량\""
+      ]
+    },
+    "google-gemini4-argon-deprecation": {
+      "count": 1,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "normal",
+      "example_titles": [
+        "Google, Gemini 4 Argon 모델 오늘(12월 15일) 서비스 종료"
+      ]
+    },
+    "google-tensorflow-maintenance-keras": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "Google, TensorFlow 2.22 유지보수 모드 전환 — 신규 AI는 Keras·JAX·TorchTPU로"
+      ]
+    },
+    "microsoft-mai-code-release": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "Microsoft, AI 코딩 모델 'MAI Code 2.1' 발표 — GPT-6.2 Astra와 동급 코딩 성능"
+      ]
+    },
+    "anthropic-libgen-publishers-lawsuit": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "음반사 수정 소장, Dario Amodei의 LibGen 불법 복제 직접 승인 의혹 주장 — 30억 달러 소송"
+      ]
+    },
+    "crowdstrike-china-ai-spy-tool": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "CrowdStrike, 중국 연계 스파이가 무료 AI 도구로 290개 조직 타격 — 국가 주도 AI 사이버전 본격화"
+      ]
+    },
+    "openai-chatgpt-teen-safety": {
+      "count": 1,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI, 청소년 안전 규정 ChatGPT에 추가 — 미 의회 미성년자 AI 기준 논의 앞두고"
       ]
     }
   }
