@@ -1,23 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "window_days": 7,
   "themes": [
-    {
-      "keyword": "bill-tpg-takeprivate",
-      "count": 7,
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-12-07",
-      "articles": [
-        "investment-bill-tpg-6b-takeprivate",
-        "investment-bill-tpg-6b-takeprivate",
-        "investment-bill-tpg-1128",
-        "investment-bill-tpg-1129",
-        "investment-bill-tpg-1130",
-        "investment-bill-tpg-takeprivate",
-        "investment-bill-tpg-takeprivate"
-      ]
-    },
     {
       "keyword": "stablecoin-volume-2026",
       "count": 7,
@@ -34,9 +19,9 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 12,
+      "count": 13,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
@@ -49,17 +34,8 @@
         "regulation-fdic-genius-act-final",
         "regulation-fdic-genius-act-final-1212",
         "regulation-genius-act-fdic-final",
-        "regulation-genius-act-fdic-final"
-      ]
-    },
-    {
-      "keyword": "ziina-series-b-mena",
-      "count": 2,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07",
-      "articles": [
-        "investment-ziina-series-b-mena",
-        "investment-ziina-series-b-mena"
+        "regulation-genius-act-fdic-final",
+        "regulation-occ-genius-act"
       ]
     },
     {
@@ -71,18 +47,6 @@
         "investment-thunes-januar-1204",
         "investment-thunes-januar",
         "investment-thunes-januar-1210"
-      ]
-    },
-    {
-      "keyword": "stripe-stablecoin-card-business",
-      "count": 4,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
-      "articles": [
-        "payments-stripe-stablecoin-card",
-        "payments-stripe-stablecoin-card-business",
-        "payments-stripe-stablecoin-card-business",
-        "payments-stripe-stablecoin-card"
       ]
     },
     {
@@ -141,29 +105,6 @@
       ]
     },
     {
-      "keyword": "tossbank-usdc-poc",
-      "count": 4,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
-      "articles": [
-        "remittance-tossbank-usdc-poc",
-        "remittance-tossbank-usdc-poc",
-        "remittance-tossbank-usdc-poc",
-        "remittance-tossbank-usdc-poc"
-      ]
-    },
-    {
-      "keyword": "aracore-bloquo-pix-stablecoin",
-      "count": 3,
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
-      "articles": [
-        "remittance-aracore-bloquo-pix",
-        "remittance-aracore-bloquo-pix-1206",
-        "remittance-aracore-bloquo-pix"
-      ]
-    },
-    {
       "keyword": "thunes-hecto-financial-korea",
       "count": 1,
       "first_seen": "2026-12-10",
@@ -202,20 +143,12 @@
     },
     {
       "keyword": "tossbank-student-remittance-2026",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "articles": [
-        "remittance-tossbank-student-promo"
-      ]
-    },
-    {
-      "keyword": "qivalis-mica-euro-consortium",
-      "count": 1,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "articles": [
-        "digital-banking-qivalis-mica-euro-consortium"
+        "remittance-tossbank-student-promo",
+        "remittance-tossbank-student"
       ]
     },
     {
@@ -229,16 +162,17 @@
     },
     {
       "keyword": "revolut-france-banking-license",
-      "count": 6,
+      "count": 7,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "articles": [
         "digital-banking-revolut-france-license",
         "digital-banking-revolut-france-1209",
         "digital-banking-revolut-france-1210",
         "digital-banking-revolut-france-license",
         "digital-banking-revolut-france-acpr",
-        "digital-banking-revolut-france-rollout"
+        "digital-banking-revolut-france-rollout",
+        "digital-banking-revolut-france"
       ]
     },
     {
@@ -267,9 +201,9 @@
     },
     {
       "keyword": "korea-internet-banks-foreign-competition",
-      "count": 8,
+      "count": 9,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "articles": [
         "digital-banking-korea-internet-banks-foreign-competition",
         "digital-banking-korea-internet-banks-foreign",
@@ -278,7 +212,8 @@
         "digital-banking-kbank-foreign-residents-1211",
         "digital-banking-kakaobank-foreigner-1212",
         "digital-banking-kakaobank-foreigner",
-        "digital-banking-kbank-foreign-residents"
+        "digital-banking-kbank-foreign-residents",
+        "digital-banking-korea-foreign"
       ]
     },
     {
@@ -312,20 +247,21 @@
     },
     {
       "keyword": "affirm-bank-fdic-charter",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "articles": [
         "lending-affirm-bank-fdic-charter-1212",
         "lending-affirm-fdic-charter",
-        "lending-affirm-fdic-charter"
+        "lending-affirm-fdic-charter",
+        "lending-affirm-bank-fdic"
       ]
     },
     {
       "keyword": "eu-psd3-psr-vote",
-      "count": 10,
+      "count": 11,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "articles": [
         "regulation-eu-psd3-psr-plenary",
         "regulation-eu-psd3-psr-vote",
@@ -336,54 +272,20 @@
         "regulation-eu-psd3-psr-vote-1211",
         "regulation-eu-psd3-psr-vote-1212",
         "regulation-eu-psd3-psr-vote",
-        "regulation-eu-psd3-psr-vote"
-      ]
-    },
-    {
-      "keyword": "stablecoin-infrastructure-battleground",
-      "count": 1,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "articles": [
-        "payments-stablecoin-infrastructure-battleground"
-      ]
-    },
-    {
-      "keyword": "jpmorgan-hyundai-agentic-payments",
-      "count": 1,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "articles": [
-        "payments-jpmorgan-hyundai-agentic"
-      ]
-    },
-    {
-      "keyword": "sofi-big-business-banking",
-      "count": 1,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "articles": [
-        "digital-banking-sofi-big-business"
-      ]
-    },
-    {
-      "keyword": "eba-stablecoin-emt-report",
-      "count": 1,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "articles": [
-        "regulation-eba-stablecoin-emt-report"
+        "regulation-eu-psd3-psr-vote",
+        "regulation-eu-psd3-psr"
       ]
     },
     {
       "keyword": "korea-efta-revision-dec2026",
-      "count": 3,
+      "count": 4,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "articles": [
         "regulation-korea-efta-revision",
         "regulation-korea-efta-revision-1210",
-        "regulation-korea-efta-revision"
+        "regulation-korea-efta-revision",
+        "regulation-korea-efta-dec2026"
       ]
     },
     {
@@ -544,11 +446,75 @@
     },
     {
       "keyword": "navi-india-ipo-filing",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "articles": [
+        "investment-navi-india-ipo",
         "investment-navi-india-ipo"
+      ]
+    },
+    {
+      "keyword": "credit-mutuel-arkea-cyberattack",
+      "count": 1,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "articles": [
+        "regulation-credit-mutuel-arkea"
+      ]
+    },
+    {
+      "keyword": "uk-fca-transaction-reporting",
+      "count": 1,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "articles": [
+        "regulation-fca-transaction-reporting"
+      ]
+    },
+    {
+      "keyword": "payment-connect-china-macao-qr",
+      "count": 1,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "articles": [
+        "payments-payment-connect-china-macao"
+      ]
+    },
+    {
+      "keyword": "national-bank-canada-wise-platform",
+      "count": 1,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "articles": [
+        "payments-national-bank-canada-wise"
+      ]
+    },
+    {
+      "keyword": "lemfi-bvnk-stablecoin-remittance",
+      "count": 1,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "articles": [
+        "remittance-lemfi-bvnk"
+      ]
+    },
+    {
+      "keyword": "mercado-pago-argentina-banking",
+      "count": 1,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "articles": [
+        "digital-banking-mercado-pago"
+      ]
+    },
+    {
+      "keyword": "atlanticus-axiom-bank-deal",
+      "count": 1,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "articles": [
+        "investment-atlanticus-axiom"
       ]
     }
   ]
