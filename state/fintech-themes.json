@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "window_days": 7,
   "themes": [
     {
@@ -19,9 +19,9 @@
     },
     {
       "keyword": "genius-act-jan2027-effective",
-      "count": 13,
+      "count": 15,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "articles": [
         "regulation-genius-act-jan2027-effective",
         "regulation-genius-act-jan2027-1203",
@@ -35,7 +35,9 @@
         "regulation-fdic-genius-act-final-1212",
         "regulation-genius-act-fdic-final",
         "regulation-genius-act-fdic-final",
-        "regulation-occ-genius-act"
+        "regulation-occ-genius-act",
+        "regulation-occ-genius-act-open",
+        "regulation-fdic-genius-act-rule"
       ]
     },
     {
@@ -87,33 +89,6 @@
       ]
     },
     {
-      "keyword": "metamask-stablecoin-payroll",
-      "count": 1,
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "articles": [
-        "payments-metamask-stablecoin-payroll-1210"
-      ]
-    },
-    {
-      "keyword": "gcash-sui-stablecoin-remittance",
-      "count": 1,
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "articles": [
-        "payments-gcash-sui-stablecoin"
-      ]
-    },
-    {
-      "keyword": "thunes-hecto-financial-korea",
-      "count": 1,
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "articles": [
-        "remittance-thunes-hecto-financial-korea-1210"
-      ]
-    },
-    {
       "keyword": "payoneer-stablecoin-launch",
       "count": 8,
       "first_seen": "2026-12-06",
@@ -143,21 +118,13 @@
     },
     {
       "keyword": "tossbank-student-remittance-2026",
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "articles": [
         "remittance-tossbank-student-promo",
-        "remittance-tossbank-student"
-      ]
-    },
-    {
-      "keyword": "nu-holdings-us-expansion",
-      "count": 1,
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "articles": [
-        "digital-banking-nu-holdings-us-expansion-1210"
+        "remittance-tossbank-student",
+        "remittance-tossbank-student-promo"
       ]
     },
     {
@@ -300,15 +267,6 @@
       ]
     },
     {
-      "keyword": "redotpay-us-ipo-plan",
-      "count": 1,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "articles": [
-        "investment-redotpay-ipo-plan"
-      ]
-    },
-    {
       "keyword": "payward-occ-national-trust",
       "count": 2,
       "first_seen": "2026-12-09",
@@ -326,24 +284,6 @@
       "articles": [
         "regulation-occ-banks-vc-fintech-1209",
         "regulation-occ-banks-vc-fintech-1210"
-      ]
-    },
-    {
-      "keyword": "uphold-dlt-finance-acquisition",
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "articles": [
-        "investment-uphold-dlt-finance-1209"
-      ]
-    },
-    {
-      "keyword": "korean-fintech-hacking-incident",
-      "count": 1,
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "articles": [
-        "regulation-korean-fintech-hacking-1211"
       ]
     },
     {
@@ -456,19 +396,21 @@
     },
     {
       "keyword": "credit-mutuel-arkea-cyberattack",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "articles": [
+        "regulation-credit-mutuel-arkea",
         "regulation-credit-mutuel-arkea"
       ]
     },
     {
       "keyword": "uk-fca-transaction-reporting",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "articles": [
+        "regulation-fca-transaction-reporting",
         "regulation-fca-transaction-reporting"
       ]
     },
@@ -483,10 +425,11 @@
     },
     {
       "keyword": "national-bank-canada-wise-platform",
-      "count": 1,
+      "count": 2,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
       "articles": [
+        "payments-national-bank-canada-wise",
         "payments-national-bank-canada-wise"
       ]
     },
@@ -515,6 +458,87 @@
       "last_seen": "2026-12-15",
       "articles": [
         "investment-atlanticus-axiom"
+      ]
+    },
+    {
+      "keyword": "jcb-matsuya-stablecoin-pilot",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "payments-jcb-matsuya-stablecoin"
+      ]
+    },
+    {
+      "keyword": "bitget-reap-stablecoin-visa",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "payments-bitget-reap-stablecoin-visa"
+      ]
+    },
+    {
+      "keyword": "anchorage-adiusd-genius-act",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "payments-anchorage-adiusd"
+      ]
+    },
+    {
+      "keyword": "oaknorth-us-banking-charter",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "digital-banking-oaknorth-us-charter"
+      ]
+    },
+    {
+      "keyword": "avant-bank-charter",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "digital-banking-avant-bank-charter"
+      ]
+    },
+    {
+      "keyword": "tampa-bay-fcu-alkami",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "digital-banking-tampa-bay-fcu-alkami"
+      ]
+    },
+    {
+      "keyword": "cross-river-bank-fdic-consent",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "regulation-cross-river-fdic-consent"
+      ]
+    },
+    {
+      "keyword": "india-rbi-fintech-intermediary",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "regulation-india-rbi-fintech"
+      ]
+    },
+    {
+      "keyword": "cftc-247-derivatives-roundtable",
+      "count": 1,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "articles": [
+        "regulation-cftc-247-roundtable"
       ]
     }
   ]
