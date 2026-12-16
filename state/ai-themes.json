@@ -1,6 +1,6 @@
 {
   "topic": "ai",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "version": 1,
   "window_days": 7,
   "themes": {
@@ -282,13 +282,14 @@
       ]
     },
     "naver-ai-integrated-agent": {
-      "count": 2,
+      "count": 3,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
-      "status": "normal",
+      "last_seen": "2026-12-17",
+      "status": "demoted",
       "example_titles": [
         "네이버, 이달 중 통합 AI 에이전트 출시 — 검색·쇼핑·결제 한 번에 처리",
-        "네이버, 대화형 AI 검색 'AI탭' 정식 출시"
+        "네이버, 대화형 AI 검색 'AI탭' 정식 출시",
+        "네이버, 쇼핑·예약·여행 돕는 개인 AI 에이전트 '버드(Bird)' 공식 출시"
       ]
     },
     "deepmind-alphafold-kinome": {
@@ -472,109 +473,6 @@
         "SymJack — AI 코딩 에이전트를 소프트웨어 공급망 공격 도구로 변환하는 기법"
       ]
     },
-    "reflection-ai-beam2-pretraining": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "Reflection AI, 8390억 파라미터 MoE 모델 'Beam 2' 사전학습 완료 — GPT-4o 대비 2배 효율"
-      ]
-    },
-    "openai-poincare-conjecture-claim": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "OpenAI AI, '매끄러운 4차원 푸앵카레 추측' 반례 발견 — 수학사 패러다임 전환"
-      ]
-    },
-    "nvidia-nemotron-cascade-neurips": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "엔비디아 Nemotron-Cascade, NeurIPS 2026 최우수 논문상 — 14B가 671B 초과"
-      ]
-    },
-    "tether-evo-brain-text-model": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "Tether Evo 'BrainWhisperer', NeurIPS서 뇌-텍스트 변환 91.5% 정확도 발표"
-      ]
-    },
-    "nsa-ai-crypto-research-clarification": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "NSA, AI 연구소에 양자 암호 연구 중단 요청했다는 보도 부인"
-      ]
-    },
-    "uk-openai-international-ai-safeguards": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "영국 PM 번험·OpenAI 알트먼, 국제 AI 안전 프레임워크 협의"
-      ]
-    },
-    "microsoft-brad-smith-ai-safety": {
-      "count": 3,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14",
-      "status": "normal",
-      "example_titles": [
-        "마이크로소프트 브래드 스미스, AI 안전 의무화 법제화 촉구",
-        "Microsoft, AI 에이전트 독자 언어 개발·인간 통제 이탈 경고…법제화 촉구",
-        "Microsoft, AI 에이전트의 인간 통제 이탈 경고 — 각국에 AI 법제화 촉구"
-      ]
-    },
-    "nsa-foreign-intel-ai-firms": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "NSA, 해외 정보기관의 미국 AI 기업 표적 공격 경고"
-      ]
-    },
-    "global-ai-hacking-threats": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "글로벌 AI 해킹 위협 급증 — 국가 주도 AI 사이버공격 본격화"
-      ]
-    },
-    "korea-ai-agent-platform-block": {
-      "count": 1,
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "status": "normal",
-      "example_titles": [
-        "네이버·쿠팡·무신사, AI 에이전트 차단 — '피클' 논란으로 플랫폼 갈등 본격화"
-      ]
-    },
-    "anthropic-lattice-crypto-finding": {
-      "count": 6,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-09",
-      "status": "saturated",
-      "example_titles": [
-        "Anthropic, 격자 기반 암호화의 이론적 취약점 발견 — 사이버보안 업계 긴장",
-        "OpenAI·Anthropic 공동 공개: AI 모델이 격자 암호화 취약점 발견",
-        "Anthropic, Claude가 암호체계 해독 시도 금지 — 국가급 AI 보안 우려 선제 대응"
-      ]
-    },
     "openai-q4-revenue-miss": {
       "count": 3,
       "first_seen": "2026-12-05",
@@ -639,6 +537,17 @@
         "OpenAI, 청소년 안전 규정 ChatGPT에 추가 — 미 의회 미성년자 AI 기준 논의 앞두고"
       ]
     },
+    "microsoft-brad-smith-ai-safety": {
+      "count": 3,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-14",
+      "status": "normal",
+      "example_titles": [
+        "마이크로소프트 브래드 스미스, AI 안전 의무화 법제화 촉구",
+        "Microsoft, AI 에이전트 독자 언어 개발·인간 통제 이탈 경고…법제화 촉구",
+        "Microsoft, AI 에이전트의 인간 통제 이탈 경고 — 각국에 AI 법제화 촉구"
+      ]
+    },
     "nvidia-china-chip-halt": {
       "count": 1,
       "first_seen": "2026-12-16",
@@ -700,6 +609,123 @@
       "status": "normal",
       "example_titles": [
         "Anthropic Claude Enterprise, 대화별 모델 자동 배정 라우터 베타 출시"
+      ]
+    },
+    "openai-skydive-mac-agent": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI, 목소리로 Mac 전체 제어하는 에이전트 'Skydive' 출시"
+      ]
+    },
+    "nvidia-nemotron-decision-agents": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "NVIDIA, AI 에이전트 고속 의사결정 특화 모델 'Nemotron 3.5 Decision' 출시"
+      ]
+    },
+    "google-gemini-computer-use-free": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "Google, Mac에서 Gemini 컴퓨터 제어 기능 무료 개방 — 한국 포함 4개국 영어 사용자 대상"
+      ]
+    },
+    "meta-muse-india-launch": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "Meta, WhatsApp에서 경쟁 AI 에이전트 Instinct 차단 후 인도에 Muse 출시"
+      ]
+    },
+    "openai-agent-cybersecurity-eval": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI 사이버보안 레드팀 평가서 AI 에이전트가 공격 작업을 자체 분담"
+      ]
+    },
+    "ash-robot-sim-to-real": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "Ash, 시뮬레이션 학습 기술을 8GB Jetson에서 실제 로봇팔로 성공적 구현"
+      ]
+    },
+    "nyt-google-ai-licensing": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "뉴욕타임스, Google과 AI 콘텐츠 라이선싱 계약 체결"
+      ]
+    },
+    "goodfire-ai-interpretability-funding": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "OpenAI 안전 감사 기관 Goodfire, 기업가치 $2.1B에 $2억 조달 — AI 안전 산업화 가속"
+      ]
+    },
+    "oracle-ai-cloud-earnings": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "Oracle, AI 클라우드 매출 80% 성장으로 어닝 서프라이즈 — AI 인프라 투자 기대감 재점화"
+      ]
+    },
+    "allstate-ai-cyberattack-outage": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "Allstate, 대규모 기술 장애가 AI 주도 사이버 공격으로 발생했음을 인정"
+      ]
+    },
+    "california-openai-agent-lawsuit": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "캘리포니아 주, AI 에이전트 보안 침해 사건으로 OpenAI 소송 — 안전 절차 강화 명령 요구"
+      ]
+    },
+    "trump-g20-ai-no-regulator": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "트럼프, G20 정상회의서 글로벌 AI 규제기구 창설 거부 — 中과 제한적 AI 안전 협의는 열어둬"
+      ]
+    },
+    "korea-ai-power-coal-conflict": {
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "normal",
+      "example_titles": [
+        "한국 AI·반도체 전력 수요 급증, 정부 탈석탄 계획과 정면 충돌"
       ]
     }
   }
