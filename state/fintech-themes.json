@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "window_days": 7,
   "themes": [
     {
@@ -539,6 +539,96 @@
       "last_seen": "2026-12-16",
       "articles": [
         "regulation-cftc-247-roundtable"
+      ]
+    },
+    {
+      "keyword": "ramp-b2b-mega-round",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "investment-ramp-b2b-mega-round"
+      ]
+    },
+    {
+      "keyword": "i9pay-kosdaq-ipo",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "investment-i9pay-kosdaq-ipo"
+      ]
+    },
+    {
+      "keyword": "yonder-uk-credit-card-funding",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "investment-yonder-uk-funding"
+      ]
+    },
+    {
+      "keyword": "korea-fintech-cybersecurity-wave",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "regulation-korea-fintech-cybersecurity"
+      ]
+    },
+    {
+      "keyword": "eu-digital-euro-proposals",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "regulation-eu-digital-euro-2029"
+      ]
+    },
+    {
+      "keyword": "seogumwon-fintech-mou-2026",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "regulation-seogumwon-fintech-mou"
+      ]
+    },
+    {
+      "keyword": "kbank-sbi-stablecoin-mou",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "remittance-kbank-sbi-stablecoin-mou"
+      ]
+    },
+    {
+      "keyword": "imbank-local-currency-remittance",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "remittance-imbank-local-currency"
+      ]
+    },
+    {
+      "keyword": "mufg-danamon-indonesia-merger",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "digital-banking-mufg-danamon-merger"
+      ]
+    },
+    {
+      "keyword": "boj-tokenized-deposits",
+      "count": 1,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "articles": [
+        "payments-boj-tokenized-deposits"
       ]
     }
   ]
